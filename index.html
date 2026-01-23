@@ -4,110 +4,110 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KEDARNATH ADVERTISING | Marketing Agency</title>
-<meta name="description" content="Kedarnath Advertising – premium digital marketing and growth partner.">
+<meta name="description" content="Kedarnath Advertising – smart digital marketing, strong creatives and clear strategy for business growth.">
 
-<link rel="icon" type="image/png" href="/favicon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- Favicons -->
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#f3f4f6">
 
+<!-- Font -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google Analytics (replace ID) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXX');
+</script>
+
+<!-- Facebook Pixel (replace ID) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'PIXEL_ID_HERE');
+fbq('track', 'PageView');
+</script>
 
 <style>
 :root{
-  --bg:#f3f4f6;
-  --panel:#ffffff;
-  --border:#e5e7eb;
-  --text:#0f172a;
-  --muted:#6b7280;
-  --accent:#c9a24d;
+--bg:#f3f4f6;
+--panel:#ffffff;
+--border:#e5e7eb;
+--text:#0f172a;
+--muted:#6b7280;
+--accent:#c9a24d;
 }
-
-/* RESET */
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
 html{scroll-behavior:smooth}
 
-/* ===== PREMIUM AGENCY BACKGROUND (NOT PLAIN) ===== */
+/* MARKETING AGENCY BACKGROUND */
 body{
-  color:var(--text);
-  overflow-x:hidden;
-  background:
-    radial-gradient(circle at 15% 20%, rgba(201,162,77,0.10), transparent 35%),
-    radial-gradient(circle at 85% 80%, rgba(201,162,77,0.08), transparent 40%),
-    linear-gradient(#f8f9fb, #f3f4f6);
-}
-
-/* subtle grid overlay */
-body::after{
-  content:"";
-  position:fixed;
-  inset:0;
-  background-image:
-    linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
-  background-size:120px 120px;
-  pointer-events:none;
-  z-index:-1;
+background:
+radial-gradient(circle at 20% 20%, rgba(201,162,77,.12), transparent 35%),
+radial-gradient(circle at 80% 80%, rgba(201,162,77,.08), transparent 40%),
+linear-gradient(#f8f9fb,#f3f4f6);
+color:var(--text);
+overflow-x:hidden;
 }
 
 /* HEADER */
 header{
-  position:fixed;top:0;left:0;width:100%;
-  padding:20px 72px;
-  display:flex;justify-content:space-between;align-items:center;
-  background:rgba(248,249,251,.92);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--border);
-  z-index:1000;
+position:fixed;top:0;width:100%;
+padding:18px 70px;
+display:flex;justify-content:space-between;align-items:center;
+background:rgba(248,249,251,.95);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border);
+z-index:1000;
 }
-
-/* BRAND */
 .brand{
-  font-size:13px;
-  letter-spacing:3px;
-  font-weight:600;
-  background:linear-gradient(90deg,#c9a24d,#e8d38a,#c9a24d);
-  background-size:200% auto;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  animation:brandMove 8s linear infinite;
+font-size:13px;letter-spacing:3px;font-weight:600;
+background:linear-gradient(90deg,#c9a24d,#e8d38a,#c9a24d);
+background-size:200% auto;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:brand 8s linear infinite;
 }
-@keyframes brandMove{to{background-position:200%}}
-
+@keyframes brand{to{background-position:200%}}
 nav{display:flex;gap:36px}
 nav a{font-size:13px;color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--text)}
-
-.hamburger{display:none;flex-direction:column;gap:6px;cursor:pointer}
+.hamburger{display:none;flex-direction:column;gap:6px}
 .hamburger span{width:26px;height:2px;background:#111}
 
 /* MOBILE MENU */
 .mobile-menu{
-  position:fixed;inset:0;background:#fff;
-  display:flex;align-items:center;justify-content:center;
-  transform:translateX(100%);transition:.4s;z-index:999;
+position:fixed;inset:0;background:#fff;
+display:flex;align-items:center;justify-content:center;
+transform:translateX(100%);transition:.4s;z-index:999;
 }
 .mobile-menu.active{transform:translateX(0)}
-.mobile-menu ul{list-style:none;text-align:center}
+.mobile-menu ul{text-align:center;list-style:none}
 .mobile-menu li{margin:24px 0}
-.mobile-menu a{font-size:24px;color:#111;text-decoration:none;font-weight:500}
+.mobile-menu a{font-size:24px;color:#111;text-decoration:none}
 
 /* SECTIONS */
-section{max-width:1280px;margin:auto;padding:220px 72px}
+section{max-width:1280px;margin:auto;padding:220px 70px}
 .divider{border-top:1px solid var(--border);padding-top:180px}
 
 /* HERO */
 .hero{min-height:100vh;display:flex;align-items:center}
-.hero h1{
-  font-size:72px;font-weight:700;line-height:1.03;max-width:900px;
-}
+.hero h1{font-size:72px;line-height:1.03}
 .hero h1 span{color:var(--accent)}
-.hero p{
-  margin-top:36px;max-width:720px;font-size:20px;color:var(--muted);
-}
+.hero p{margin-top:36px;max-width:720px;font-size:20px;color:var(--muted)}
 .hero a{
-  display:inline-block;margin-top:64px;
-  padding:20px 60px;background:var(--accent);
-  color:#000;border-radius:60px;font-weight:600;text-decoration:none;
+display:inline-block;margin-top:60px;
+padding:20px 60px;background:var(--accent);
+color:#000;border-radius:60px;font-weight:600;text-decoration:none;
 }
 
 /* SPLIT */
@@ -117,55 +117,54 @@ section{max-width:1280px;margin:auto;padding:220px 72px}
 .split ul{margin-top:28px}
 .split li{margin-bottom:16px}
 
-/* SERVICES */
-.services-grid{
-  margin-top:100px;
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:90px;
+/* FORM */
+form{
+background:#fff;padding:80px;border-radius:24px;
+border:1px solid var(--border);
 }
-.service{border-top:2px solid var(--accent);padding-top:24px}
-.service h3{font-size:18px}
-.service p{margin-top:10px;color:var(--muted)}
-
-/* PROCESS */
-.process-grid{
-  margin-top:100px;
-  display:grid;grid-template-columns:repeat(4,1fr);
-  gap:40px;
+input,select,textarea{
+width:100%;padding:16px;margin-bottom:20px;
+border:1px solid var(--border);border-radius:8px;
+font-size:15px;
 }
-.process-step{border-top:1px solid var(--border);padding-top:26px}
-.process-step span{color:var(--accent);font-weight:600;font-size:14px}
-
-/* CONTACT */
-.contact{
-  background:#fff;padding:80px;border-radius:24px;
-  border:1px solid var(--border);
+textarea{min-height:120px}
+label{font-size:14px;font-weight:600}
+button{
+width:100%;padding:18px;
+background:var(--accent);border:none;
+border-radius:50px;font-weight:700;font-size:16px;
+cursor:pointer;
 }
-.contact p{margin-top:16px;color:var(--muted)}
 
 /* FOOTER */
 footer{
-  border-top:1px solid var(--border);
-  padding:60px;text-align:center;
-  font-size:13px;color:#777;
+border-top:1px solid var(--border);
+padding:50px;text-align:center;
+font-size:13px;color:#777;
 }
 
-/* FLOAT */
+/* FLOATING ACTIONS */
 .whatsapp{
-  position:fixed;right:28px;bottom:28px;
-  background:#25d366;color:#fff;
-  padding:14px 22px;border-radius:40px;
-  font-weight:600;text-decoration:none;
+position:fixed;right:28px;bottom:28px;
+background:#25d366;color:#fff;
+padding:14px 22px;border-radius:40px;
+font-weight:600;text-decoration:none;
+}
+.call{
+position:fixed;right:28px;bottom:84px;
+background:#111;color:#fff;
+padding:12px 18px;border-radius:40px;
+font-size:14px;text-decoration:none;
 }
 
 /* RESPONSIVE */
 @media(max-width:1000px){
-  header{padding:18px 24px}
-  nav{display:none}
-  .hamburger{display:flex}
-  section{padding:160px 24px}
-  .hero h1{font-size:44px}
-  .split,.services-grid,.process-grid{grid-template-columns:1fr}
+header{padding:16px 24px}
+nav{display:none}
+.hamburger{display:flex}
+section{padding:160px 24px}
+.hero h1{font-size:44px}
+.split{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -173,86 +172,112 @@ footer{
 <body>
 
 <header>
-  <div class="brand">KEDARNATH ADVERTISING</div>
-  <nav>
-    <a href="#services">Services</a>
-    <a href="#process">Process</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+<div class="brand">KEDARNATH ADVERTISING</div>
+<nav>
+<a href="#mission">Mission</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Inquiry</a>
+</nav>
+<div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </header>
 
 <div class="mobile-menu" id="menu">
-  <ul>
-    <li><a href="#services" onclick="toggleMenu()">Services</a></li>
-    <li><a href="#process" onclick="toggleMenu()">Process</a></li>
-    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-  </ul>
+<ul>
+<li><a href="#mission" onclick="toggleMenu()">Mission</a></li>
+<li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+<li><a href="#contact" onclick="toggleMenu()">Inquiry</a></li>
+</ul>
 </div>
 
 <section class="hero">
-  <div>
-    <h1>Marketing Partner<br><span>for Serious Brands</span></h1>
-    <p>We help businesses and political campaigns grow through strategy, clarity, and disciplined execution.</p>
-    <a href="#contact">Request Strategy Call</a>
-  </div>
+<div>
+<h1>Marketing Partner<br><span>for Local Businesses</span></h1>
+<p>We help local businesses grow using smart digital marketing, strong creatives, and clear strategy.</p>
+<a href="#contact">Request Strategy Call</a>
+</div>
 </section>
 
-<section class="divider split">
-  <div>
-    <h2>Our Mission</h2>
-    <p>Help local businesses grow using smart digital marketing, strong creatives, and clear strategy.</p>
-  </div>
-  <div>
-    <h2>Our Experience</h2>
-    <ul>
-      <li>Hands-on execution, not theory</li>
-      <li>Digital, creative & political campaigns</li>
-      <li>Deep understanding of Indian market behavior</li>
-    </ul>
-  </div>
-</section>
-
-<section id="services" class="divider">
-  <h2 style="font-size:44px">Services</h2>
-  <div class="services-grid">
-    <div class="service"><h3>Digital Marketing</h3><p>Strategy-led growth</p></div>
-    <div class="service"><h3>Content Creation</h3><p>Posts, reels & creatives</p></div>
-    <div class="service"><h3>Social Media Ads</h3><p>Lead & awareness campaigns</p></div>
-    <div class="service"><h3>Social Media Management</h3><p>Consistent brand presence</p></div>
-    <div class="service"><h3>Graphic Design</h3><p>High-quality visuals</p></div>
-    <div class="service"><h3>Video Editing</h3><p>Impact-driven videos</p></div>
-    <div class="service"><h3>Monthly Packages</h3><p>Long-term retainers</p></div>
-    <div class="service"><h3>Political Campaigns</h3><p>Digital & creative strategy</p></div>
-  </div>
-</section>
-
-<section id="process" class="divider">
-  <h2 style="font-size:44px">Our Process</h2>
-  <div class="process-grid">
-    <div class="process-step"><span>01</span><p>Understand goals</p></div>
-    <div class="process-step"><span>02</span><p>Build strategy</p></div>
-    <div class="process-step"><span>03</span><p>Execute consistently</p></div>
-    <div class="process-step"><span>04</span><p>Optimize & scale</p></div>
-  </div>
+<section id="mission" class="divider split">
+<div>
+<h2>Our Mission</h2>
+<p>Help local businesses grow using smart digital marketing, strong creatives, and clear strategy.</p>
+</div>
+<div id="experience">
+<h2>Our Experience</h2>
+<ul>
+<li>Hands-on background, not theory</li>
+<li>Worked with local businesses, coaching classes, tea brands, schools, service providers</li>
+<li>Created content, ads, reels, designs, print creatives</li>
+<li>Managed digital marketing and printing/branding under one setup</li>
+<li>Strong understanding of local market behavior and pricing psychology</li>
+</ul>
+</div>
 </section>
 
 <section id="contact" class="divider">
-  <h2 style="font-size:44px">Contact</h2>
-  <div class="contact">
-    <p><strong>Business:</strong> KEDARNATH ADVERTISING</p>
-    <p><strong>WhatsApp:</strong> 9921613113</p>
-    <p><strong>Email:</strong> kedarnathadvertising208@gmail.com</p>
-  </div>
+<h2 style="font-size:44px">Start a Project</h2>
+
+<form action="thank-you.html">
+
+<input placeholder="Full Name *" required>
+<input placeholder="Mobile Number (WhatsApp Preferred) *" required>
+<input type="email" placeholder="Email Address *" required>
+
+<input placeholder="Business Name *" required>
+
+<select required>
+<option>Business Type *</option>
+<option>Shop / Local Business</option>
+<option>Brand</option>
+<option>Political / Public Figure</option>
+<option>Coaching / Education</option>
+<option>Startup</option>
+</select>
+
+<input placeholder="City / Area *" required>
+
+<label>Services Needed *</label>
+<label><input type="checkbox"> Social Media Management</label><br>
+<label><input type="checkbox"> Ads / Lead Generation</label><br>
+<label><input type="checkbox"> Graphic Design</label><br>
+<label><input type="checkbox"> Video / Reels Editing</label><br>
+<label><input type="checkbox"> Printing & Branding</label><br><br>
+
+<textarea placeholder="What result do you expect?" required></textarea>
+
+<select required>
+<option>Monthly Budget *</option>
+<option>₹5,000 – ₹10,000</option>
+<option>₹10,000 – ₹25,000</option>
+<option>₹25,000 – ₹50,000</option>
+<option>₹50,000+</option>
+<option>Not Sure (Educate Me)</option>
+</select>
+
+<select required>
+<option>When do you want to start?</option>
+<option>Immediately</option>
+<option>Within 7 days</option>
+<option>This month</option>
+<option>Just exploring</option>
+</select>
+
+<textarea placeholder="Why should we work with you?" required></textarea>
+
+<button>Request Strategy Call</button>
+</form>
 </section>
 
-<footer>© 2026 KEDARNATH ADVERTISING • Marketing Agency</footer>
+<footer>
+© 2026 KEDARNATH ADVERTISING • Marketing Agency
+</footer>
 
+<a class="call" href="tel:9921613113">Call Now</a>
 <a class="whatsapp" href="https://wa.me/919921613113" target="_blank">WhatsApp</a>
 
 <script>
 function toggleMenu(){
-  document.getElementById('menu').classList.toggle('active');
+document.getElementById('menu').classList.toggle('active');
 }
 </script>
 
