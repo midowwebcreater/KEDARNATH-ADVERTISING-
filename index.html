@@ -1,358 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KEDARNATH ADVERTISING | Premium Marketing Agency</title>
-<meta name="description" content="Kedarnath Advertising – smart digital marketing, strong creatives, clear strategy." />
 
-<link rel="icon" href="favicon.png" />
-<link rel="apple-touch-icon" href="apple-touch-icon.png" />
-<meta name="theme-color" content="#f3f4f6" />
-
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- GA (replace ID) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-XXXXXXX');
-</script>
-
-<!-- FB Pixel (replace ID) -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){
-n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','PIXEL_ID');
-fbq('track','PageView');
-</script>
 
 <style>
 :root{
-  --bg:#f3f4f6;
-  --panel:#ffffff;
-  --border:#e5e7eb;
-  --text:#0f172a;
-  --muted:#6b7280;
-  --accent:#c9a24d;
+--bg:#f4f5f7;
+--panel:#ffffff;
+--border:#e5e7eb;
+--text:#0f172a;
+--muted:#6b7280;
+--accent:#c9a24d;
 }
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
 html{scroll-behavior:smooth}
 
-/* ===== Animated Marketing-Agency Background (3D feel) ===== */
+/* ===== BACKGROUND ===== */
 body{
-  background:
-    radial-gradient(circle at 15% 20%, rgba(201,162,77,.18), transparent 40%),
-    radial-gradient(circle at 85% 80%, rgba(201,162,77,.12), transparent 45%),
-    linear-gradient(#fafbfc,#f3f4f6);
-  color:var(--text);
-  overflow-x:hidden;
+background:
+radial-gradient(circle at 18% 22%, rgba(201,162,77,.18), transparent 40%),
+radial-gradient(circle at 82% 78%, rgba(201,162,77,.12), transparent 45%),
+linear-gradient(#fafbfc,#f4f5f7);
+color:var(--text);
 }
-canvas{position:fixed;inset:0;z-index:-1}
 
-/* ===== Header ===== */
+/* ===== HEADER ===== */
 header{
-  position:fixed;top:0;left:0;width:100%;
-  padding:18px 64px;
-  display:flex;justify-content:space-between;align-items:center;
-  background:rgba(250,251,252,.92);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--border);
-  z-index:1000;
+position:fixed;top:0;width:100%;
+padding:18px 64px;
+display:flex;justify-content:space-between;align-items:center;
+background:rgba(250,251,252,.95);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border);
+z-index:1000;
 }
 .brand{
-  font-size:13px;letter-spacing:3px;font-weight:600;
-  background:linear-gradient(90deg,#c9a24d,#ead28a,#c9a24d);
-  background-size:200% auto;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  animation:brand 8s linear infinite;
+font-size:13px;letter-spacing:3px;font-weight:600;
+background:linear-gradient(90deg,#c9a24d,#ead28a,#c9a24d);
+background-size:200% auto;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:brand 8s linear infinite;
 }
 @keyframes brand{to{background-position:200%}}
-nav{display:flex;gap:28px}
-nav a{font-size:13px;color:var(--muted);text-decoration:none}
-nav a:hover{color:var(--text)}
-.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
-.hamburger span{width:26px;height:2px;background:#111}
+nav a{margin-left:26px;font-size:13px;color:var(--muted);text-decoration:none}
 
-/* Mobile menu */
-.mobile-menu{
-  position:fixed;inset:0;background:#fff;
-  display:flex;align-items:center;justify-content:center;
-  transform:translateX(100%);transition:.4s;z-index:999;
-}
-.mobile-menu.active{transform:translateX(0)}
-.mobile-menu ul{list-style:none;text-align:center}
-.mobile-menu li{margin:22px 0}
-.mobile-menu a{font-size:22px;color:#111;text-decoration:none}
+/* ===== SECTIONS ===== */
+section{max-width:1280px;margin:auto;padding:170px 64px}
+.divider{border-top:1px solid var(--border);padding-top:140px}
+h1{font-size:62px}
+h2{font-size:40px;margin-bottom:40px}
+p{color:var(--muted)}
 
-/* ===== Layout ===== */
-section{max-width:1280px;margin:auto;padding:200px 64px}
-.divider{border-top:1px solid var(--border);padding-top:160px}
+/* ===== HERO ===== */
+.hero{min-height:90vh;display:flex;align-items:center}
+.hero span{color:var(--accent)}
 
-/* ===== Hero ===== */
-.hero{min-height:100vh;display:flex;align-items:center}
-.hero h1{font-size:68px;line-height:1.05}
-.hero h1 span{color:var(--accent)}
-.hero p{margin-top:30px;max-width:720px;font-size:19px;color:var(--muted)}
-.hero a{
-  display:inline-block;margin-top:48px;
-  padding:18px 56px;background:var(--accent);
-  color:#000;border-radius:50px;font-weight:600;text-decoration:none;
+/* ===== SERVICES ===== */
+.services-list{max-width:900px}
+.service-row{display:flex;gap:22px;margin-bottom:40px}
+.icon-wrap{
+width:54px;height:54px;border-radius:14px;
+display:flex;align-items:center;justify-content:center;
+font-size:22px;
 }
+.g1{background:linear-gradient(135deg,#fceabb,#f8b500)}
+.g2{background:linear-gradient(135deg,#e0c3fc,#8ec5fc)}
+.g3{background:linear-gradient(135deg,#f093fb,#f5576c)}
+.g4{background:linear-gradient(135deg,#cfd9df,#e2ebf0)}
+.g5{background:linear-gradient(135deg,#a1c4fd,#c2e9fb)}
+.g6{background:linear-gradient(135deg,#f6d365,#fda085)}
+.g7{background:linear-gradient(135deg,#d4fc79,#96e6a1)}
+.g8{background:linear-gradient(135deg,#fdfbfb,#ebedee)}
 
-/* ===== Services ===== */
-.services-grid{
-  margin-top:90px;
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:60px;
+/* ===== PORTFOLIO ===== */
+.filters button{
+padding:10px 18px;border-radius:40px;
+border:1px solid var(--border);background:#fff;margin-right:10px;
 }
-.service{border-top:2px solid var(--accent);padding-top:20px}
-.service h3{font-size:18px}
-.service p{margin-top:8px;color:var(--muted)}
-
-/* ===== Portfolio ===== */
-.portfolio-grid{
-  margin-top:80px;
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:30px;
-}
-.port-item{
-  background:#fff;border-radius:16px;
-  border:1px solid var(--border);overflow:hidden;
-}
-.port-item img{width:100%;display:block}
-.port-item div{padding:18px;font-size:14px;color:var(--muted)}
-
-/* ===== Testimonials ===== */
-.testimonials{overflow:hidden;margin-top:60px}
-.testi-track{
-  display:flex;gap:40px;width:max-content;
-  animation:testi 35s linear infinite;
-}
-@keyframes testi{to{transform:translateX(-50%)}}
-.testi-card{
-  min-width:320px;background:#fff;
-  border:1px solid var(--border);border-radius:16px;
-  padding:26px;font-size:15px;color:var(--muted);
+.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.port{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.port img,.port video{width:100%;height:220px;object-fit:cover}
+.video-cover{
+height:220px;background:#000;color:#fff;
+display:flex;align-items:center;justify-content:center;font-size:50px;cursor:pointer;
 }
 
-/* ===== Mission / Experience ===== */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:100px}
-.split h2{font-size:40px}
-.split li{margin-bottom:14px;color:var(--muted)}
-
-/* ===== Inquiry Form ===== */
-form{
-  background:#fff;padding:60px;border-radius:20px;
-  border:1px solid var(--border);
+/* ===== MARQUEE (TESTIMONIALS + CLIENTS) ===== */
+.marquee{overflow:hidden}
+.track{display:flex;gap:40px;width:max-content;animation:scroll 40s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.card{
+min-width:320px;background:#fff;border:1px solid var(--border);
+border-radius:16px;padding:24px;color:var(--muted);
 }
-input,select,textarea{
-  width:100%;padding:14px;margin-bottom:18px;
-  border:1px solid var(--border);border-radius:8px;
-}
-textarea{min-height:110px}
-label{font-size:14px;font-weight:600}
-button{
-  width:100%;padding:16px;background:var(--accent);
-  border:none;border-radius:50px;font-weight:700;cursor:pointer;
+.client-logo img{
+height:46px;filter:grayscale(100%);opacity:.8;
 }
 
-/* ===== Footer & Floating ===== */
-footer{
-  border-top:1px solid var(--border);
-  padding:40px;text-align:center;font-size:13px;color:#777;
-}
-.whatsapp{
-  position:fixed;right:24px;bottom:24px;
-  background:#25d366;color:#fff;
-  padding:14px 20px;border-radius:40px;
-  text-decoration:none;font-weight:600;
-}
-.call{
-  position:fixed;right:24px;bottom:82px;
-  background:#111;color:#fff;
-  padding:12px 18px;border-radius:40px;
-  text-decoration:none;font-size:14px;
-}
+/* ===== FORM ===== */
+form{background:#fff;padding:60px;border-radius:20px;border:1px solid var(--border)}
+input,textarea{width:100%;padding:14px;margin-bottom:16px;border:1px solid var(--border);border-radius:8px}
+button{width:100%;padding:16px;background:var(--accent);border:none;border-radius:50px;font-weight:700}
 
-/* ===== Responsive ===== */
 @media(max-width:900px){
-  header{padding:16px 24px}
-  nav{display:none}
-  .hamburger{display:flex}
-  section{padding:160px 24px}
-  .hero h1{font-size:44px}
-  .services-grid,.portfolio-grid,.split{grid-template-columns:1fr}
+section{padding:130px 24px}
+h1{font-size:42px}
 }
 </style>
 </head>
 
 <body>
-<canvas id="bg"></canvas>
 
 <header>
-  <div class="brand">KEDARNATH ADVERTISING</div>
-  <nav>
-    <a href="#services">Services</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#testimonials">Testimonials</a>
-    <a href="#contact">Inquiry</a>
-  </nav>
-  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+<div class="brand">KEDARNATH ADVERTISING</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Inquiry</a>
+</nav>
 </header>
 
-<div class="mobile-menu" id="menu">
-  <ul>
-    <li><a href="#services" onclick="toggleMenu()">Services</a></li>
-    <li><a href="#portfolio" onclick="toggleMenu()">Portfolio</a></li>
-    <li><a href="#testimonials" onclick="toggleMenu()">Testimonials</a></li>
-    <li><a href="#contact" onclick="toggleMenu()">Inquiry</a></li>
-  </ul>
-</div>
-
 <section class="hero">
-  <div>
-    <h1>Marketing Partner<br><span>for Serious Businesses</span></h1>
-    <p>Help local businesses grow using smart digital marketing, strong creatives, and clear strategy.</p>
-    <a href="#contact">Request Strategy Call</a>
-  </div>
+<div>
+<h1>Marketing Partner<br><span>for Serious Businesses</span></h1>
+<p>Helping local businesses grow using smart digital marketing and strong creatives.</p>
+</div>
 </section>
 
 <section id="services" class="divider">
-  <h2 style="font-size:42px">Services</h2>
-  <div class="services-grid">
-    <div class="service"><h3>Digital Marketing</h3><p>Growth strategy</p></div>
-    <div class="service"><h3>Content Creation</h3><p>Posts, reels & creatives</p></div>
-    <div class="service"><h3>Social Media Ads</h3><p>Lead generation</p></div>
-    <div class="service"><h3>Social Media Management</h3><p>Brand consistency</p></div>
-    <div class="service"><h3>Graphic Design</h3><p>Visual communication</p></div>
-    <div class="service"><h3>Video Editing</h3><p>High-impact edits</p></div>
-    <div class="service"><h3>Monthly Packages</h3><p>Long-term retainers</p></div>
-    <div class="service"><h3>Political Campaigns</h3><p>Digital & creative strategy</p></div>
-  </div>
+<h2>Services</h2>
+<div class="services-list">
+<div class="service-row"><div class="icon-wrap g1">📈</div><div><b>Digital Marketing</b><p>Strategy-led growth</p></div></div>
+<div class="service-row"><div class="icon-wrap g2">✍️</div><div><b>Content Creation</b><p>Posts & reels</p></div></div>
+<div class="service-row"><div class="icon-wrap g3">🎯</div><div><b>Social Media Ads</b><p>Lead generation</p></div></div>
+<div class="service-row"><div class="icon-wrap g4">📱</div><div><b>Social Media Management</b><p>Brand consistency</p></div></div>
+<div class="service-row"><div class="icon-wrap g5">🎨</div><div><b>Graphic Design</b><p>Creative visuals</p></div></div>
+<div class="service-row"><div class="icon-wrap g6">🎬</div><div><b>Video Editing</b><p>High-impact edits</p></div></div>
+<div class="service-row"><div class="icon-wrap g7">📦</div><div><b>Monthly Packages</b><p>Retainers</p></div></div>
+<div class="service-row"><div class="icon-wrap g8">🏛️</div><div><b>Political Campaigns</b><p>Digital outreach</p></div></div>
+</div>
 </section>
 
-<section id="portfolio" class="divider">
-  <h2 style="font-size:42px">Portfolio</h2>
-  <div class="portfolio-grid">
-    <div class="port-item"><img src="assets/portfolio1.jpg" alt=""><div>Social Media Creatives</div></div>
-    <div class="port-item"><img src="assets/portfolio2.jpg" alt=""><div>Ad Campaigns</div></div>
-    <div class="port-item"><img src="assets/portfolio3.jpg" alt=""><div>Video / Reels</div></div>
-  </div>
+<section class="divider">
+<h2>Our Clients</h2>
+<div class="marquee">
+<div class="track client-logo">
+<img src="assets/clients/client-1.png">
+<img src="assets/clients/client-2.png">
+<img src="assets/clients/client-3.png">
+<img src="assets/clients/client-4.png">
+<img src="assets/clients/client-1.png">
+</div>
+</div>
+<div class="marquee" style="margin-top:30px">
+<div class="track client-logo" style="animation-direction:reverse">
+<img src="assets/clients/client-5.png">
+<img src="assets/clients/client-6.png">
+<img src="assets/clients/client-3.png">
+<img src="assets/clients/client-4.png">
+<img src="assets/clients/client-5.png">
+</div>
+</div>
 </section>
 
-<section id="testimonials" class="divider">
-  <h2 style="font-size:42px">Testimonials</h2>
-  <div class="testimonials">
-    <div class="testi-track">
-      <div class="testi-card">Professional team with clear strategy.<br><b>– Rohit Patil</b></div>
-      <div class="testi-card">Great creatives & consistent growth.<br><b>– Sneha Kulkarni</b></div>
-      <div class="testi-card">Understands local market very well.<br><b>– Business Owner</b></div>
-      <div class="testi-card">Professional team with clear strategy.<br><b>– Rohit Patil</b></div>
-    </div>
-  </div>
-</section>
-
-<section class="divider split">
-  <div>
-    <h2>Our Mission</h2>
-    <p>Help local businesses grow using smart digital marketing, strong creatives, and clear strategy.</p>
-  </div>
-  <div>
-    <h2>Our Experience</h2>
-    <ul>
-      <li>Hands-on background, not theory</li>
-      <li>Worked with local businesses, coaching, schools, brands</li>
-      <li>Digital + printing under one setup</li>
-      <li>Strong understanding of customer psychology</li>
-    </ul>
-  </div>
+<section class="divider">
+<h2>Testimonials</h2>
+<div class="marquee">
+<div class="track">
+<div class="card">Professional & result driven – Rohit Patil</div>
+<div class="card">Strong creatives – Sneha Kulkarni</div>
+<div class="card">Local market expert – Akash Jadhav</div>
+<div class="card">Trustworthy agency – Pooja Deshmukh</div>
+</div>
+</div>
 </section>
 
 <section id="contact" class="divider">
-  <h2 style="font-size:42px">Start a Project</h2>
-  <form action="thank-you.html">
-    <input placeholder="Full Name *" required>
-    <input placeholder="Mobile Number (WhatsApp Preferred) *" required>
-    <input type="email" placeholder="Email Address *" required>
+<h2>Start a Project</h2>
+<form>
+<input placeholder="Full Name *" required>
+<input placeholder="Mobile Number *" required>
+<input placeholder="Email Address *" required>
 
-    <input placeholder="Business Name *" required>
-    <select required>
-      <option>Business Type *</option>
-      <option>Shop / Local Business</option>
-      <option>Brand</option>
-      <option>Political / Public Figure</option>
-      <option>Coaching / Education</option>
-      <option>Startup</option>
-    </select>
-    <input placeholder="City / Area *" required>
+<label><b>Select Services</b></label><br><br>
+<label><input type="checkbox"> Digital Marketing</label><br>
+<label><input type="checkbox"> Content Creation</label><br>
+<label><input type="checkbox"> Social Media Ads</label><br>
+<label><input type="checkbox"> Social Media Management</label><br>
+<label><input type="checkbox"> Graphic Design</label><br>
+<label><input type="checkbox"> Video Editing</label><br>
+<label><input type="checkbox"> Monthly Packages</label><br>
+<label><input type="checkbox"> Political Campaigns</label><br><br>
 
-    <label>Services Needed *</label>
-    <label><input type="checkbox"> Social Media Management</label><br>
-    <label><input type="checkbox"> Ads / Lead Generation</label><br>
-    <label><input type="checkbox"> Graphic Design</label><br>
-    <label><input type="checkbox"> Video / Reels Editing</label><br>
-    <label><input type="checkbox"> Printing & Branding</label><br><br>
-
-    <textarea placeholder="What result do you expect?" required></textarea>
-
-    <select required>
-      <option>Monthly Budget *</option>
-      <option>₹5,000 – ₹10,000</option>
-      <option>₹10,000 – ₹25,000</option>
-      <option>₹25,000 – ₹50,000</option>
-      <option>₹50,000+</option>
-      <option>Not Sure (Educate Me)</option>
-    </select>
-
-    <select required>
-      <option>When do you want to start?</option>
-      <option>Immediately</option>
-      <option>Within 7 days</option>
-      <option>This month</option>
-      <option>Just exploring</option>
-    </select>
-
-    <textarea placeholder="Why should we work with you?" required></textarea>
-    <button>Request Strategy Call</button>
-  </form>
+<textarea placeholder="What result do you expect?" required></textarea>
+<button>Request Strategy Call</button>
+</form>
 </section>
 
-<footer>© 2026 KEDARNATH ADVERTISING • Marketing Agency</footer>
+<footer style="text-align:center;padding:40px;color:#777">
+© 2026 KEDARNATH ADVERTISING
+</footer>
 
-<a class="call" href="tel:9921613113">Call</a>
-<a class="whatsapp" href="https://wa.me/919921613113" target="_blank">WhatsApp</a>
-
-<script>
-function toggleMenu(){
-  document.getElementById('menu').classList.toggle('active');
-}
-
-/* Light 3D particle motion (performance-safe) */
-const c=document.getElementById('bg'),ctx=c.getContext('2d');
-let w,h,pts=[];
-function resize(){w=c.width=innerWidth;h=c.height=innerHeight}
-addEventListener('resize',resize);resize();
-for(let i=0;i<70;i++)pts.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25});
-(function anim(){
-  ctx.clearRect(0,0,w,h);
-  pts.forEach(p=>{
-    p.x+=p.vx;p.y+=p.vy;
-    if(p.x<0||p.x>w)p.vx*=-1;
-    if(p.y<0||p.y>h)p.vy*=-1;
-    ctx.fillStyle="rgba(201,162,77,.45)";
-    ctx.beginPath();ctx.arc(p.x,p.y,1.2,0,Math.PI*2);ctx.fill();
-  });
-  requestAnimationFrame(anim);
-})();
-</script>
 </body>
 </html>
