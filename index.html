@@ -1,68 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KEDARNATH ADVERTISING | Premium Marketing Agency</title>
-<meta name="description" content="Kedarnath Advertising – smart digital marketing, creatives, ads, branding & political campaigns.">
+<meta name="description" content="Kedarnath Advertising – smart digital marketing, strong creatives, clear strategy, political campaigns." />
 
-<link rel="icon" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+/* ================== THEME ================== */
 :root{
---bg:#f4f5f7;--panel:#fff;--border:#e5e7eb;
---text:#0f172a;--muted:#6b7280;--accent:#c9a24d;
+  --bg:#f4f5f7;
+  --panel:#ffffff;
+  --border:#e5e7eb;
+  --text:#0f172a;
+  --muted:#6b7280;
+  --accent:#c9a24d;
 }
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
 html{scroll-behavior:smooth}
 body{
-background:
-radial-gradient(circle at 18% 22%, rgba(201,162,77,.18), transparent 40%),
-radial-gradient(circle at 82% 78%, rgba(201,162,77,.12), transparent 45%),
-linear-gradient(#fafbfc,#f4f5f7);
-color:var(--text);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(201,162,77,.18), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(201,162,77,.12), transparent 45%),
+    linear-gradient(#fafbfc,#f4f5f7);
+  color:var(--text);
+  overflow-x:hidden;
 }
 
-/* HEADER */
+/* ================== HEADER ================== */
 header{
-position:fixed;top:0;width:100%;
-padding:18px 64px;
-display:flex;justify-content:space-between;align-items:center;
-background:rgba(250,251,252,.95);
-backdrop-filter:blur(12px);
-border-bottom:1px solid var(--border);
-z-index:1000;
+  position:fixed;top:0;width:100%;
+  padding:18px 64px;
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(250,251,252,.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  z-index:1000;
 }
 .brand{
-font-size:13px;letter-spacing:3px;font-weight:600;
-background:linear-gradient(90deg,#c9a24d,#ead28a,#c9a24d);
-background-size:200% auto;
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-animation:brand 8s linear infinite;
+  font-size:13px;letter-spacing:3px;font-weight:600;
+  background:linear-gradient(90deg,#c9a24d,#ead28a,#c9a24d);
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:brand 8s linear infinite;
 }
 @keyframes brand{to{background-position:200%}}
-nav a{margin-left:26px;font-size:13px;color:var(--muted);text-decoration:none}
+nav a{
+  margin-left:26px;font-size:13px;
+  color:var(--muted);text-decoration:none
+}
+nav a:hover{color:var(--text)}
 
-/* SECTIONS */
+/* ================== SECTIONS ================== */
 section{max-width:1280px;margin:auto;padding:170px 64px}
 .divider{border-top:1px solid var(--border);padding-top:140px}
-h1{font-size:62px}
+h1{font-size:62px;line-height:1.05}
 h2{font-size:40px;margin-bottom:40px}
 p{color:var(--muted)}
 
-/* HERO */
+/* ================== HERO ================== */
 .hero{min-height:90vh;display:flex;align-items:center}
 .hero span{color:var(--accent)}
+.hero-cta{
+  display:inline-block;margin-top:40px;
+  padding:18px 56px;border-radius:50px;
+  background:var(--accent);color:#000;
+  font-weight:600;text-decoration:none
+}
 
-/* SERVICES */
-.services-list{max-width:900px}
-.service-row{display:flex;gap:22px;margin-bottom:40px}
-.icon{
-width:54px;height:54px;border-radius:14px;
-display:flex;align-items:center;justify-content:center;font-size:22px;
+/* ================== SERVICES (LOGO / ICON STYLE + 3D FEEL) ================== */
+.services-grid{
+  max-width:1000px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:40px;
+}
+.service-card{
+  display:flex;gap:22px;
+  padding:26px;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  transform-style:preserve-3d;
+  transition:transform .4s, box-shadow .4s;
+}
+.service-card:hover{
+  transform:translateY(-8px) rotateX(2deg) rotateY(-2deg);
+  box-shadow:0 25px 60px rgba(0,0,0,.12);
+}
+.service-icon{
+  width:64px;height:64px;border-radius:16px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;flex-shrink:0;
+  box-shadow:0 12px 30px rgba(0,0,0,.18);
 }
 .g1{background:linear-gradient(135deg,#fceabb,#f8b500)}
 .g2{background:linear-gradient(135deg,#e0c3fc,#8ec5fc)}
@@ -72,64 +107,90 @@ display:flex;align-items:center;justify-content:center;font-size:22px;
 .g6{background:linear-gradient(135deg,#f6d365,#fda085)}
 .g7{background:linear-gradient(135deg,#d4fc79,#96e6a1)}
 .g8{background:linear-gradient(135deg,#fdfbfb,#ebedee)}
+.service-card h4{margin-bottom:6px}
 
-/* PORTFOLIO */
+/* ================== PORTFOLIO ================== */
 .filters button{
-padding:10px 18px;border-radius:40px;
-border:1px solid var(--border);background:#fff;margin-right:10px;cursor:pointer
+  padding:10px 18px;border-radius:40px;
+  border:1px solid var(--border);
+  background:#fff;margin-right:10px;cursor:pointer
 }
-.filters button.active{background:var(--accent);border-color:var(--accent)}
+.filters button.active{
+  background:var(--accent);border-color:var(--accent)
+}
 .portfolio{
-display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:26px;
 }
 .port{
-background:#fff;border:1px solid var(--border);
-border-radius:16px;overflow:hidden
+  background:#fff;border:1px solid var(--border);
+  border-radius:16px;overflow:hidden;
+  transition:transform .35s, box-shadow .35s;
 }
-.port img,.port video{width:100%;height:220px;object-fit:cover}
+.port:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+.port img,.port video{
+  width:100%;height:220px;object-fit:cover;display:block
+}
 .video-cover{
-height:220px;background:#000;color:#fff;
-display:flex;align-items:center;justify-content:center;
-font-size:50px;cursor:pointer
+  height:220px;background:#000;color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:52px;cursor:pointer
 }
 
-/* MARQUEE */
+/* ================== MARQUEE (CLIENTS + TESTIMONIALS) ================== */
 .marquee{overflow:hidden}
 .track{
-display:flex;gap:40px;width:max-content;
-animation:scroll 40s linear infinite
+  display:flex;gap:40px;width:max-content;
+  animation:scroll 40s linear infinite
 }
 @keyframes scroll{to{transform:translateX(-50%)}}
 .card{
-min-width:320px;background:#fff;border:1px solid var(--border);
-border-radius:16px;padding:24px;color:var(--muted)
+  min-width:320px;background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;padding:24px;color:var(--muted)
 }
-.client-logo img{height:46px;filter:grayscale(100%);opacity:.8}
+.client-logo img{
+  height:46px;filter:grayscale(100%);
+  opacity:.85
+}
 
-/* FORM */
-form{background:#fff;padding:60px;border-radius:20px;border:1px solid var(--border)}
+/* ================== FORM ================== */
+form{
+  background:#fff;padding:60px;
+  border-radius:20px;border:1px solid var(--border)
+}
 input,textarea{
-width:100%;padding:14px;margin-bottom:16px;
-border:1px solid var(--border);border-radius:8px
+  width:100%;padding:14px;margin-bottom:16px;
+  border:1px solid var(--border);border-radius:8px
 }
 button{
-width:100%;padding:16px;background:var(--accent);
-border:none;border-radius:50px;font-weight:700;cursor:pointer
+  width:100%;padding:16px;
+  background:var(--accent);
+  border:none;border-radius:50px;
+  font-weight:700;cursor:pointer
 }
 
-/* WHATSAPP */
+/* ================== WHATSAPP ================== */
 .whatsapp-float{
-position:fixed;right:22px;bottom:22px;
-width:58px;height:58px;background:#25D366;color:#fff;
-border-radius:50%;display:flex;align-items:center;justify-content:center;
-font-size:26px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);
-z-index:9999
+  position:fixed;right:22px;bottom:22px;
+  width:58px;height:58px;
+  background:#25D366;color:#fff;
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:26px;text-decoration:none;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+  z-index:9999
 }
 
-/* RESPONSIVE */
+/* ================== RESPONSIVE ================== */
 @media(max-width:900px){
-section{padding:130px 24px}
-h1{font-size:42px}
+  section{padding:130px 24px}
+  h1{font-size:42px}
+  .services-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -137,140 +198,141 @@ h1{font-size:42px}
 <body>
 
 <header>
-<div class="brand">KEDARNATH ADVERTISING</div>
-<nav>
-<a href="#services">Services</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#contact">Inquiry</a>
-</nav>
+  <div class="brand">KEDARNATH ADVERTISING</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Inquiry</a>
+  </nav>
 </header>
 
 <section class="hero">
-<div>
-<h1>Marketing Partner<br><span>for Serious Businesses</span></h1>
-<p>Helping local businesses grow using smart digital marketing and strong creatives.</p>
-</div>
+  <div>
+    <h1>Marketing Partner<br><span>for Serious Businesses</span></h1>
+    <p>Helping local businesses grow using smart digital marketing, strong creatives, and clear strategy.</p>
+    <a class="hero-cta" href="#contact">Request Strategy Call</a>
+  </div>
 </section>
 
 <section id="services" class="divider">
-<h2>Services</h2>
-<div class="services-list">
-<div class="service-row"><div class="icon g1">📈</div><div><b>Digital Marketing</b><p>Strategy-led growth</p></div></div>
-<div class="service-row"><div class="icon g2">✍️</div><div><b>Content Creation</b><p>Posts & reels</p></div></div>
-<div class="service-row"><div class="icon g3">🎯</div><div><b>Social Media Ads</b><p>Lead generation</p></div></div>
-<div class="service-row"><div class="icon g4">📱</div><div><b>Social Media Management</b><p>Brand consistency</p></div></div>
-<div class="service-row"><div class="icon g5">🎨</div><div><b>Graphic Design</b><p>Creative visuals</p></div></div>
-<div class="service-row"><div class="icon g6">🎬</div><div><b>Video Editing</b><p>High-impact edits</p></div></div>
-<div class="service-row"><div class="icon g7">📦</div><div><b>Monthly Packages</b><p>Retainers</p></div></div>
-<div class="service-row"><div class="icon g8">🏛️</div><div><b>Political Campaigns</b><p>Digital outreach</p></div></div>
-</div>
+  <h2>Services</h2>
+  <div class="services-grid">
+    <div class="service-card"><div class="service-icon g1">📈</div><div><h4>Digital Marketing</h4><p>Strategy-led growth & performance.</p></div></div>
+    <div class="service-card"><div class="service-icon g2">✍️</div><div><h4>Content Creation</h4><p>Posts, captions & reels.</p></div></div>
+    <div class="service-card"><div class="service-icon g3">🎯</div><div><h4>Social Media Ads</h4><p>Lead generation & ROI focus.</p></div></div>
+    <div class="service-card"><div class="service-icon g4">📱</div><div><h4>Social Media Management</h4><p>Consistency & brand voice.</p></div></div>
+    <div class="service-card"><div class="service-icon g5">🎨</div><div><h4>Graphic Design</h4><p>High-impact visuals.</p></div></div>
+    <div class="service-card"><div class="service-icon g6">🎬</div><div><h4>Video Editing</h4><p>Reels & ad edits.</p></div></div>
+    <div class="service-card"><div class="service-icon g7">📦</div><div><h4>Monthly Packages</h4><p>Retainers for growth.</p></div></div>
+    <div class="service-card"><div class="service-icon g8">🏛️</div><div><h4>Political Campaigns</h4><p>Digital & creative outreach.</p></div></div>
+  </div>
 </section>
 
 <section id="portfolio" class="divider">
-<h2>Portfolio</h2>
-<div class="filters">
-<button class="active" onclick="loadPortfolio('all',this)">All</button>
-<button onclick="loadPortfolio('reels',this)">Reels</button>
-<button onclick="loadPortfolio('social',this)">Social</button>
-<button onclick="loadPortfolio('ads',this)">Ads</button>
-<button onclick="loadPortfolio('design',this)">Design</button>
-<button onclick="loadPortfolio('print',this)">Print</button>
-<button onclick="loadPortfolio('political',this)">Political</button>
-</div>
-<div class="portfolio" id="portfolioBox"></div>
+  <h2>Portfolio</h2>
+  <div class="filters">
+    <button class="active" onclick="loadPortfolio('all',this)">All</button>
+    <button onclick="loadPortfolio('reels',this)">Reels</button>
+    <button onclick="loadPortfolio('social',this)">Social</button>
+    <button onclick="loadPortfolio('ads',this)">Ads</button>
+    <button onclick="loadPortfolio('design',this)">Design</button>
+    <button onclick="loadPortfolio('print',this)">Print</button>
+    <button onclick="loadPortfolio('political',this)">Political</button>
+  </div>
+  <div class="portfolio" id="portfolioBox"></div>
 </section>
 
 <section class="divider">
-<h2>Our Clients</h2>
-<div class="marquee">
-<div class="track client-logo">
-<img src="client-1.png"><img src="client-2.png"><img src="client-3.png">
-<img src="client-4.png"><img src="client-1.png">
-</div>
-</div>
-<div class="marquee" style="margin-top:30px">
-<div class="track client-logo" style="animation-direction:reverse">
-<img src="client-5.png"><img src="client-6.png"><img src="client-3.png">
-<img src="client-4.png"><img src="client-5.png">
-</div>
-</div>
+  <h2>Our Clients</h2>
+  <div class="marquee">
+    <div class="track client-logo">
+      <img src="client-1.png"><img src="client-2.png"><img src="client-3.png">
+      <img src="client-4.png"><img src="client-1.png">
+    </div>
+  </div>
+  <div class="marquee" style="margin-top:30px">
+    <div class="track client-logo" style="animation-direction:reverse">
+      <img src="client-5.png"><img src="client-6.png"><img src="client-3.png">
+      <img src="client-4.png"><img src="client-5.png">
+    </div>
+  </div>
 </section>
 
 <section class="divider">
-<h2>Testimonials</h2>
-<div class="marquee">
-<div class="track">
-<div class="card">Professional & result driven – Rohit Patil</div>
-<div class="card">Strong creatives – Sneha Kulkarni</div>
-<div class="card">Local market expert – Akash Jadhav</div>
-<div class="card">Trustworthy agency – Pooja Deshmukh</div>
-</div>
-</div>
+  <h2>Testimonials</h2>
+  <div class="marquee">
+    <div class="track">
+      <div class="card">Professional & result driven – Rohit Patil</div>
+      <div class="card">Strong creatives & ads – Sneha Kulkarni</div>
+      <div class="card">Understands local market – Akash Jadhav</div>
+      <div class="card">Trustworthy partner – Pooja Deshmukh</div>
+    </div>
+  </div>
 </section>
 
 <section id="contact" class="divider">
-<h2>Start a Project</h2>
-<form>
-<input placeholder="Full Name *" required>
-<input placeholder="Mobile Number *" required>
-<input placeholder="Email Address *" required>
+  <h2>Start a Project</h2>
+  <form>
+    <input placeholder="Full Name *" required>
+    <input placeholder="Mobile Number *" required>
+    <input placeholder="Email Address *" required>
 
-<b>Select Services</b><br><br>
-<label><input type="checkbox"> Digital Marketing</label><br>
-<label><input type="checkbox"> Content Creation</label><br>
-<label><input type="checkbox"> Social Media Ads</label><br>
-<label><input type="checkbox"> Social Media Management</label><br>
-<label><input type="checkbox"> Graphic Design</label><br>
-<label><input type="checkbox"> Video Editing</label><br>
-<label><input type="checkbox"> Monthly Packages</label><br>
-<label><input type="checkbox"> Political Campaigns</label><br><br>
+    <b>Select Services</b><br><br>
+    <label><input type="checkbox"> Digital Marketing</label><br>
+    <label><input type="checkbox"> Content Creation</label><br>
+    <label><input type="checkbox"> Social Media Ads</label><br>
+    <label><input type="checkbox"> Social Media Management</label><br>
+    <label><input type="checkbox"> Graphic Design</label><br>
+    <label><input type="checkbox"> Video Editing</label><br>
+    <label><input type="checkbox"> Monthly Packages</label><br>
+    <label><input type="checkbox"> Political Campaigns</label><br><br>
 
-<textarea placeholder="What result do you expect?" required></textarea>
-<button>Request Strategy Call</button>
-</form>
+    <textarea placeholder="What result do you expect?" required></textarea>
+    <button>Request Strategy Call</button>
+  </form>
 </section>
 
 <footer style="text-align:center;padding:40px;color:#777">
-© 2026 KEDARNATH ADVERTISING
+  © 2026 KEDARNATH ADVERTISING
 </footer>
 
 <a href="https://wa.me/919921613113" class="whatsapp-float" target="_blank">💬</a>
 
 <script>
+/* ===== ROOT-LEVEL PORTFOLIO DATA ===== */
 const DATA={
-reels:['reel-1.mp4','reel-2.mp4'],
-social:['social-1.jpg','social-2.jpg'],
-ads:['ads-1.jpg','ads-2.jpg'],
-design:['design-1.jpg','design-2.jpg'],
-print:['print-1.jpg','print-2.jpg'],
-political:['political-1.jpg','political-2.jpg']
+  reels:['reel-1.mp4','reel-2.mp4'],
+  social:['social-1.jpg','social-2.jpg'],
+  ads:['ads-1.jpg','ads-2.jpg'],
+  design:['design-1.jpg','design-2.jpg'],
+  print:['print-1.jpg','print-2.jpg'],
+  political:['political-1.jpg','political-2.jpg']
 };
 
 function loadPortfolio(type,btn){
-document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
-btn.classList.add('active');
-const box=document.getElementById('portfolioBox');
-box.innerHTML='';
-Object.keys(DATA).forEach(cat=>{
-if(type!=='all' && type!==cat) return;
-DATA[cat].forEach(file=>{
-if(file.endsWith('.mp4')){
-box.innerHTML+=`
-<div class="port">
-<div class="video-cover"
-onclick="this.outerHTML='<video src=${file} autoplay muted loop playsinline></video>'">▶</div>
-</div>`;
-}else{
-box.innerHTML+=`
-<div class="port">
-<img src="${file}" loading="lazy">
-</div>`;
-}
-});
-});
+  document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  const box=document.getElementById('portfolioBox');
+  box.innerHTML='';
+  Object.keys(DATA).forEach(cat=>{
+    if(type!=='all' && type!==cat) return;
+    DATA[cat].forEach(file=>{
+      if(file.endsWith('.mp4')){
+        box.innerHTML+=`
+        <div class="port">
+          <div class="video-cover" onclick="this.outerHTML='<video src=${file} autoplay muted loop playsinline></video>'">▶</div>
+        </div>`;
+      }else{
+        box.innerHTML+=`
+        <div class="port">
+          <img src="${file}" loading="lazy">
+        </div>`;
+      }
+    });
+  });
 }
 loadPortfolio('all');
 </script>
 
 </body>
-  </html>
+</html>
