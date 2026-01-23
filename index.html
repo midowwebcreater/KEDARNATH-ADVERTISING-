@@ -8,15 +8,15 @@
 
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#f4f5f7">
+<meta name="theme-color" content="#f3f4f6">
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
-  --bg:#f4f5f7;
+  --bg:#f3f4f6;
   --panel:#ffffff;
-  --border:#e4e6eb;
+  --border:#e5e7eb;
   --text:#0f172a;
   --muted:#6b7280;
   --accent:#c9a24d;
@@ -25,14 +25,19 @@
 /* RESET */
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
 html{scroll-behavior:smooth}
+
+/* ===== PREMIUM AGENCY BACKGROUND (NOT PLAIN) ===== */
 body{
-  background:var(--bg);
   color:var(--text);
   overflow-x:hidden;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(201,162,77,0.10), transparent 35%),
+    radial-gradient(circle at 85% 80%, rgba(201,162,77,0.08), transparent 40%),
+    linear-gradient(#f8f9fb, #f3f4f6);
 }
 
-/* SUBTLE AGENCY GRID */
-body::before{
+/* subtle grid overlay */
+body::after{
   content:"";
   position:fixed;
   inset:0;
@@ -46,13 +51,10 @@ body::before{
 
 /* HEADER */
 header{
-  position:fixed;
-  top:0;left:0;width:100%;
+  position:fixed;top:0;left:0;width:100%;
   padding:20px 72px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  background:rgba(244,245,247,.9);
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(248,249,251,.92);
   backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);
   z-index:1000;
@@ -72,11 +74,7 @@ header{
 @keyframes brandMove{to{background-position:200%}}
 
 nav{display:flex;gap:36px}
-nav a{
-  text-decoration:none;
-  font-size:13px;
-  color:var(--muted);
-}
+nav a{font-size:13px;color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--text)}
 
 .hamburger{display:none;flex-direction:column;gap:6px;cursor:pointer}
@@ -84,73 +82,36 @@ nav a:hover{color:var(--text)}
 
 /* MOBILE MENU */
 .mobile-menu{
-  position:fixed;
-  inset:0;
-  background:#fff;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  transform:translateX(100%);
-  transition:.4s;
-  z-index:999;
+  position:fixed;inset:0;background:#fff;
+  display:flex;align-items:center;justify-content:center;
+  transform:translateX(100%);transition:.4s;z-index:999;
 }
 .mobile-menu.active{transform:translateX(0)}
 .mobile-menu ul{list-style:none;text-align:center}
 .mobile-menu li{margin:24px 0}
-.mobile-menu a{
-  font-size:24px;
-  text-decoration:none;
-  color:#111;
-  font-weight:500;
-}
+.mobile-menu a{font-size:24px;color:#111;text-decoration:none;font-weight:500}
 
 /* SECTIONS */
-section{
-  max-width:1280px;
-  margin:auto;
-  padding:220px 72px;
-}
-.divider{
-  border-top:1px solid var(--border);
-  padding-top:180px;
-}
+section{max-width:1280px;margin:auto;padding:220px 72px}
+.divider{border-top:1px solid var(--border);padding-top:180px}
 
 /* HERO */
-.hero{
-  min-height:100vh;
-  display:flex;
-  align-items:center;
-}
+.hero{min-height:100vh;display:flex;align-items:center}
 .hero h1{
-  font-size:72px;
-  font-weight:700;
-  line-height:1.03;
-  max-width:900px;
+  font-size:72px;font-weight:700;line-height:1.03;max-width:900px;
 }
 .hero h1 span{color:var(--accent)}
 .hero p{
-  margin-top:36px;
-  max-width:720px;
-  font-size:20px;
-  color:var(--muted);
+  margin-top:36px;max-width:720px;font-size:20px;color:var(--muted);
 }
 .hero a{
-  display:inline-block;
-  margin-top:64px;
-  padding:20px 60px;
-  background:var(--accent);
-  color:#000;
-  border-radius:60px;
-  font-weight:600;
-  text-decoration:none;
+  display:inline-block;margin-top:64px;
+  padding:20px 60px;background:var(--accent);
+  color:#000;border-radius:60px;font-weight:600;text-decoration:none;
 }
 
 /* SPLIT */
-.split{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:140px;
-}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:140px}
 .split h2{font-size:44px}
 .split p,.split li{color:var(--muted);font-size:17px}
 .split ul{margin-top:28px}
@@ -159,67 +120,42 @@ section{
 /* SERVICES */
 .services-grid{
   margin-top:100px;
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
+  display:grid;grid-template-columns:repeat(3,1fr);
   gap:90px;
 }
-.service{
-  border-top:2px solid var(--accent);
-  padding-top:24px;
-}
+.service{border-top:2px solid var(--accent);padding-top:24px}
 .service h3{font-size:18px}
 .service p{margin-top:10px;color:var(--muted)}
 
 /* PROCESS */
 .process-grid{
   margin-top:100px;
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
+  display:grid;grid-template-columns:repeat(4,1fr);
   gap:40px;
 }
-.process-step{
-  border-top:1px solid var(--border);
-  padding-top:26px;
-}
-.process-step span{
-  font-size:14px;
-  color:var(--accent);
-  font-weight:600;
-}
+.process-step{border-top:1px solid var(--border);padding-top:26px}
+.process-step span{color:var(--accent);font-weight:600;font-size:14px}
 
 /* CONTACT */
 .contact{
-  background:#fff;
-  padding:80px;
-  border-radius:24px;
+  background:#fff;padding:80px;border-radius:24px;
   border:1px solid var(--border);
 }
-.contact p{
-  margin-top:16px;
-  color:var(--muted);
-  font-size:16px;
-}
+.contact p{margin-top:16px;color:var(--muted)}
 
 /* FOOTER */
 footer{
   border-top:1px solid var(--border);
-  padding:60px;
-  text-align:center;
-  font-size:13px;
-  color:#777;
+  padding:60px;text-align:center;
+  font-size:13px;color:#777;
 }
 
 /* FLOAT */
 .whatsapp{
-  position:fixed;
-  right:28px;
-  bottom:28px;
-  background:#25d366;
-  color:#fff;
-  padding:14px 22px;
-  border-radius:40px;
-  font-weight:600;
-  text-decoration:none;
+  position:fixed;right:28px;bottom:28px;
+  background:#25d366;color:#fff;
+  padding:14px 22px;border-radius:40px;
+  font-weight:600;text-decoration:none;
 }
 
 /* RESPONSIVE */
@@ -243,9 +179,7 @@ footer{
     <a href="#process">Process</a>
     <a href="#contact">Contact</a>
   </nav>
-  <div class="hamburger" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </div>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </header>
 
 <div class="mobile-menu" id="menu">
@@ -312,9 +246,7 @@ footer{
   </div>
 </section>
 
-<footer>
-  © 2026 KEDARNATH ADVERTISING • Marketing Agency
-</footer>
+<footer>© 2026 KEDARNATH ADVERTISING • Marketing Agency</footer>
 
 <a class="whatsapp" href="https://wa.me/919921613113" target="_blank">WhatsApp</a>
 
