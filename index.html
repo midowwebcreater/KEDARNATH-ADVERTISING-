@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KEDARNATH ADVERTISING | Premium Marketing Agency</title>
-<meta name="description" content="Kedarnath Advertising – premium digital marketing, content, ads, branding & growth partner.">
+<meta name="description" content="Kedarnath Advertising – strategy-led digital marketing, content, ads, branding and growth.">
 
-<!-- FAVICON -->
+<!-- Favicons -->
+<link rel="icon" type="image/png" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0b0b0b">
@@ -18,128 +18,229 @@
 
 <style>
 :root{
-  --bg:#0b0b0b;--panel:#121212;--border:#1f1f1f;
-  --text:#f2f2f2;--muted:#9a9a9a;--accent:#c9a24d;
+  --bg:#0b0b0b;
+  --panel:#121212;
+  --border:#1f1f1f;
+  --text:#f2f2f2;
+  --muted:#9a9a9a;
+  --accent:#c9a24d;
 }
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);overflow-x:hidden}
 
-/* BACKGROUND CANVAS */
+/* ================= BACKGROUND ================= */
 #bgCanvas{position:fixed;inset:0;z-index:-1}
 
-/* HEADER */
+/* ================= HEADER ================= */
 header{
   position:fixed;top:0;left:0;width:100%;
-  padding:18px 64px;display:flex;justify-content:space-between;align-items:center;
-  background:rgba(0,0,0,.75);backdrop-filter:blur(10px);z-index:1000
+  padding:18px 64px;
+  display:flex;justify-content:space-between;align-items:center;
+  background:rgba(0,0,0,.8);
+  backdrop-filter:blur(10px);
+  z-index:1000;
 }
 .brand{
-  font-size:14px;letter-spacing:2.5px;font-weight:600;
+  font-size:14px;
+  letter-spacing:2.5px;
+  font-weight:600;
   background:linear-gradient(90deg,#c9a24d,#f5d88c,#c9a24d);
-  background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
   animation:logoGradient 6s linear infinite;
 }
-@keyframes logoGradient{0%{background-position:0%}100%{background-position:200%}}
+@keyframes logoGradient{to{background-position:200%}}
+
 nav{display:flex;gap:28px}
 nav a{color:var(--muted);text-decoration:none;font-size:13px}
 nav a:hover{color:var(--text)}
+
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
 .hamburger span{width:24px;height:2px;background:#fff}
+
+/* Mobile menu */
 .mobile-menu{
-  position:fixed;inset:0;background:#000;display:flex;align-items:center;justify-content:center;
-  transform:translateX(100%);transition:.4s;z-index:999
+  position:fixed;inset:0;background:#000;
+  display:flex;align-items:center;justify-content:center;
+  transform:translateX(100%);
+  transition:.4s ease;
+  z-index:999;
 }
 .mobile-menu.active{transform:translateX(0)}
 .mobile-menu ul{list-style:none;text-align:center}
-.mobile-menu li{margin:18px 0}
-.mobile-menu a{color:#fff;text-decoration:none;font-size:20px;font-weight:500}
+.mobile-menu li{margin:22px 0}
+.mobile-menu a{color:#fff;text-decoration:none;font-size:22px;font-weight:500}
 
-/* LAYOUT */
-section{max-width:1300px;margin:auto;padding:140px 64px}
-.divider{border-top:1px solid var(--border);padding-top:110px}
-.reveal{opacity:0;transform:translateY(30px);transition:.8s}
-.reveal.show{opacity:1;transform:translateY(0)}
+/* ================= LAYOUT ================= */
+section{max-width:1300px;margin:auto;padding:170px 64px}
+.divider{border-top:1px solid var(--border);padding-top:150px}
+.reveal{opacity:0;transform:translateY(40px);transition:1s ease}
+.reveal.show{opacity:1;transform:none}
 
-/* HERO */
+/* ================= HERO ================= */
 .hero{min-height:100vh;display:flex;align-items:center}
-.hero h1{font-size:56px;font-weight:700;line-height:1.1;max-width:820px}
+.hero h1{
+  font-size:64px;
+  font-weight:700;
+  line-height:1.05;
+  max-width:920px;
+}
 .hero h1 span{color:var(--accent)}
-.hero p{margin-top:26px;max-width:680px;font-size:18px;color:var(--muted)}
+.hero p{
+  margin-top:30px;
+  max-width:720px;
+  font-size:19px;
+  color:var(--muted);
+}
 .hero a{
-  display:inline-block;margin-top:40px;padding:18px 48px;background:var(--accent);
-  color:#000;font-weight:600;border-radius:50px;text-decoration:none
+  display:inline-block;
+  margin-top:50px;
+  padding:20px 56px;
+  background:var(--accent);
+  color:#000;
+  font-weight:600;
+  border-radius:50px;
+  text-decoration:none;
 }
 
-/* SPLIT */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:80px}
-.split h2{font-size:36px}
+/* ================= SPLIT ================= */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:110px}
+.split h2{font-size:40px}
 .split p,.split li{color:var(--muted);font-size:17px}
-.split ul{margin-top:22px}
-.split li{margin-bottom:12px}
+.split ul{margin-top:26px}
+.split li{margin-bottom:14px}
 
-/* SERVICES */
-.services-grid{margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
-.service{border-top:1px solid var(--border);padding-top:18px}
+/* ================= SERVICES ================= */
+.services-grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:50px;
+}
+.service{
+  border-top:1px solid var(--border);
+  padding-top:22px;
+}
 .service h3{font-size:18px}
 .service p{margin-top:8px;color:var(--muted)}
 
-/* PORTFOLIO (IMAGES WIRED) */
-.portfolio-grid{margin-top:60px;display:grid;grid-template-columns:repeat(2,1fr);gap:40px}
-.port-item{background:var(--panel);padding:24px;border-radius:14px}
-.port-item h4{margin-bottom:12px}
-.port-item img{width:100%;border-radius:10px;border:1px solid var(--border)}
+/* ================= WHY US ================= */
+.why-grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+.why-box{
+  background:var(--panel);
+  padding:38px;
+  border-radius:16px;
+}
+.why-box h4{margin-bottom:10px}
 
-/* TESTIMONIALS (CONTINUOUS) */
-.testi-sub{color:var(--muted);margin:16px 0 40px;max-width:600px}
+/* ================= INDUSTRIES ================= */
+.industry-grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+.industry{
+  border:1px solid var(--border);
+  padding:26px;
+  border-radius:14px;
+  color:var(--muted);
+}
+
+/* ================= PROCESS ================= */
+.process-grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+.process-step{
+  border-top:1px solid var(--border);
+  padding-top:24px;
+}
+.process-step span{
+  color:var(--accent);
+  font-weight:600;
+  font-size:14px;
+}
+
+/* ================= TESTIMONIALS ================= */
+.testi-sub{color:var(--muted);margin:20px 0 44px;max-width:620px}
 .testi-marquee{overflow:hidden}
-.testi-track{display:flex;gap:40px;width:max-content;animation:testiScroll 45s linear infinite}
+.testi-track{
+  display:flex;
+  gap:44px;
+  width:max-content;
+  animation:testiScroll 45s linear infinite;
+}
 .testi-marquee:hover .testi-track{animation-play-state:paused}
-.testi-card{min-width:360px;background:var(--panel);padding:32px;border-radius:14px;border:1px solid var(--border)}
+.testi-card{
+  min-width:360px;
+  background:var(--panel);
+  padding:34px;
+  border-radius:16px;
+  border:1px solid var(--border);
+}
 .testi-card p{font-size:15px;color:var(--muted);line-height:1.6}
 .testi-card span{display:block;margin-top:14px;font-size:14px;font-weight:500}
-@keyframes testiScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes testiScroll{to{transform:translateX(-50%)}}
 
-/* LOGOS */
-.logos{overflow:hidden;margin-top:60px}
-.logo-track{display:flex;gap:80px;animation:logoScroll 30s linear infinite}
-.logo-track img{height:56px;opacity:.85}
-@keyframes logoScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* POLITICAL */
-.flower{position:relative;width:400px;height:400px;margin:80px auto}
-.flower-center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-weight:600}
-.petal{position:absolute;width:100px;text-align:center}
-.petal img{width:86px;height:86px;border-radius:50%;border:3px solid var(--accent)}
-.p1{top:0;left:50%;transform:translateX(-50%)}
-.p2{right:0;top:50%;transform:translateY(-50%)}
-.p3{bottom:0;left:50%;transform:translateX(-50%)}
-.p4{left:0;top:50%;transform:translateY(-50%)}
-
-/* FORM */
-form{max-width:650px}
-input,select,textarea{
-  width:100%;padding:16px;margin-bottom:22px;background:#121212;
-  border:1px solid var(--border);color:#fff;font-size:15px
+/* ================= CTA STRIP ================= */
+.cta{
+  background:linear-gradient(90deg,#151515,#0b0b0b);
+  padding:120px 64px;
+  text-align:center;
 }
-textarea{min-height:120px}
-button{padding:18px 48px;background:var(--accent);border:none;font-weight:700;cursor:pointer}
+.cta h2{font-size:42px}
+.cta p{margin:20px auto 40px;color:var(--muted);max-width:700px}
+.cta a{
+  display:inline-block;
+  padding:18px 52px;
+  background:var(--accent);
+  color:#000;
+  font-weight:700;
+  border-radius:50px;
+  text-decoration:none;
+}
 
-/* FOOTER & FLOAT */
-footer{border-top:1px solid var(--border);padding:36px;text-align:center;color:#777;font-size:13px}
+/* ================= FOOTER ================= */
+footer{
+  border-top:1px solid var(--border);
+  padding:50px;
+  text-align:center;
+  color:#777;
+  font-size:13px;
+}
+
+/* ================= WHATSAPP ================= */
 .whatsapp{
-  position:fixed;right:26px;bottom:26px;background:#25d366;color:#fff;
-  padding:14px 22px;border-radius:40px;text-decoration:none;font-weight:600
+  position:fixed;
+  right:26px;bottom:26px;
+  background:#25d366;
+  color:#fff;
+  padding:14px 22px;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:600;
 }
 
-/* RESPONSIVE */
-@media(max-width:900px){
+/* ================= RESPONSIVE ================= */
+@media(max-width:1000px){
   header{padding:16px 24px}
   nav{display:none}
   .hamburger{display:flex}
-  section{padding:120px 24px}
-  .hero h1{font-size:40px}
-  .split,.services-grid,.portfolio-grid{grid-template-columns:1fr}
+  section{padding:150px 24px}
+  .hero h1{font-size:44px}
+  .split,.services-grid,.why-grid,.industry-grid,.process-grid{
+    grid-template-columns:1fr;
+  }
   .testi-card{min-width:280px}
 }
 </style>
@@ -153,7 +254,7 @@ footer{border-top:1px solid var(--border);padding:36px;text-align:center;color:#
   <div class="brand">KEDARNATH ADVERTISING</div>
   <nav>
     <a href="#services">Services</a>
-    <a href="#portfolio">Portfolio</a>
+    <a href="#process">Process</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
@@ -162,7 +263,7 @@ footer{border-top:1px solid var(--border);padding:36px;text-align:center;color:#
 <div class="mobile-menu" id="menu">
   <ul>
     <li><a href="#services" onclick="toggleMenu()">Services</a></li>
-    <li><a href="#portfolio" onclick="toggleMenu()">Portfolio</a></li>
+    <li><a href="#process" onclick="toggleMenu()">Process</a></li>
     <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
   </ul>
 </div>
@@ -170,7 +271,7 @@ footer{border-top:1px solid var(--border);padding:36px;text-align:center;color:#
 <section class="hero reveal">
   <div>
     <h1>Premium Marketing Partner<br><span>for Serious Businesses</span></h1>
-    <p>We help businesses grow using strategy, strong creatives, and disciplined digital execution.</p>
+    <p>We help businesses grow with clear strategy, strong creatives, and disciplined execution.</p>
     <a href="#contact">Request Strategy Call</a>
   </div>
 </section>
@@ -184,120 +285,84 @@ footer{border-top:1px solid var(--border);padding:36px;text-align:center;color:#
     <h2>Our Experience</h2>
     <ul>
       <li>Hands-on execution, not theory</li>
-      <li>Local businesses, coaching, schools & brands</li>
       <li>Digital + printing under one setup</li>
-      <li>Strong understanding of local customer psychology</li>
+      <li>Strong understanding of local market behavior</li>
     </ul>
   </div>
 </section>
 
 <section id="services" class="divider reveal">
-  <h2 style="font-size:36px">Services</h2>
+  <h2 style="font-size:40px">Services</h2>
   <div class="services-grid">
     <div class="service"><h3>Digital Marketing</h3><p>Strategy-led growth</p></div>
     <div class="service"><h3>Content Creation</h3><p>Posts, reels & creatives</p></div>
     <div class="service"><h3>Social Media Ads</h3><p>ROI-focused campaigns</p></div>
-    <div class="service"><h3>Social Media Management</h3><p>Consistent branding</p></div>
-    <div class="service"><h3>Graphic Design</h3><p>Premium visuals</p></div>
-    <div class="service"><h3>Video Editing</h3><p>High-impact edits</p></div>
-    <div class="service"><h3>Monthly Packages</h3><p>Long-term growth plans</p></div>
-  </div>
-</section>
-
-<section id="portfolio" class="divider reveal">
-  <h2 style="font-size:36px">Selected Work</h2>
-  <div class="portfolio-grid">
-    <div class="port-item">
-      <h4>Social Media Creatives</h4>
-      <img src="assets/images/portfolio/social-media/sm-sample-01.jpg" alt="">
-    </div>
-    <div class="port-item">
-      <h4>Ads & Lead Campaigns</h4>
-      <img src="assets/images/portfolio/ads-campaigns/ads-sample-01.jpg" alt="">
-    </div>
-    <div class="port-item">
-      <h4>Video / Reels</h4>
-      <img src="assets/images/portfolio/video-reels/video-sample-01.jpg" alt="">
-    </div>
-    <div class="port-item">
-      <h4>Branding & Print</h4>
-      <img src="assets/images/portfolio/branding-print/print-sample-01.jpg" alt="">
-    </div>
+    <div class="service"><h3>Social Media Management</h3><p>Consistent brand presence</p></div>
+    <div class="service"><h3>Graphic Design</h3><p>High-quality visuals</p></div>
+    <div class="service"><h3>Video Editing</h3><p>Impact-driven edits</p></div>
   </div>
 </section>
 
 <section class="divider reveal">
-  <h2 style="font-size:36px">What Our Clients Say</h2>
-  <p class="testi-sub">Honest feedback from businesses, brands, and public figures.</p>
+  <h2 style="font-size:40px">Why Choose Us</h2>
+  <div class="why-grid">
+    <div class="why-box"><h4>Strategy First</h4><p>Every action backed by clear intent.</p></div>
+    <div class="why-box"><h4>Execution Discipline</h4><p>Consistent delivery, no shortcuts.</p></div>
+    <div class="why-box"><h4>Local Market Insight</h4><p>We understand pricing & psychology.</p></div>
+  </div>
+</section>
+
+<section class="divider reveal">
+  <h2 style="font-size:40px">Industries We Serve</h2>
+  <div class="industry-grid">
+    <div class="industry">Local Businesses</div>
+    <div class="industry">Coaching & Education</div>
+    <div class="industry">Service Providers</div>
+    <div class="industry">Political Campaigns</div>
+  </div>
+</section>
+
+<section id="process" class="divider reveal">
+  <h2 style="font-size:40px">Our Process</h2>
+  <div class="process-grid">
+    <div class="process-step"><span>01</span><p>Understand business goals</p></div>
+    <div class="process-step"><span>02</span><p>Create clear strategy</p></div>
+    <div class="process-step"><span>03</span><p>Execute with consistency</p></div>
+    <div class="process-step"><span>04</span><p>Measure & optimize</p></div>
+  </div>
+</section>
+
+<section class="divider reveal">
+  <h2 style="font-size:40px">Client Feedback</h2>
+  <p class="testi-sub">Real feedback from businesses and public figures we’ve worked with.</p>
   <div class="testi-marquee">
     <div class="testi-track">
       <div class="testi-card"><p>Clear strategy and disciplined execution.</p><span>— Rohit Patil</span></div>
-      <div class="testi-card"><p>Consistent creatives improved engagement.</p><span>— Sneha Kulkarni</span></div>
-      <div class="testi-card"><p>Digital and branding handled smoothly.</p><span>— Amol Deshmukh</span></div>
-      <div class="testi-card"><p>Strong political communication understanding.</p><span>— Campaign Team</span></div>
+      <div class="testi-card"><p>Professional handling of digital & branding.</p><span>— Sneha Kulkarni</span></div>
+      <div class="testi-card"><p>Strong understanding of political communication.</p><span>— Campaign Team</span></div>
       <div class="testi-card"><p>Clear strategy and disciplined execution.</p><span>— Rohit Patil</span></div>
-      <div class="testi-card"><p>Consistent creatives improved engagement.</p><span>— Sneha Kulkarni</span></div>
     </div>
   </div>
 </section>
 
-<section class="divider reveal">
-  <h2 style="font-size:36px">Trusted By Clients</h2>
-  <div class="logos">
-    <div class="logo-track">
-      <img src="assets/images/logos/logo1.png">
-      <img src="assets/images/logos/logo2.png">
-      <img src="assets/images/logos/logo3.png">
-      <img src="assets/images/logos/logo4.png">
-      <img src="assets/images/logos/logo1.png">
-      <img src="assets/images/logos/logo2.png">
-    </div>
-  </div>
+<section class="cta reveal" id="contact">
+  <h2>Let’s Build Long-Term Growth</h2>
+  <p>We work with businesses serious about quality, consistency and results.</p>
+  <a href="https://wa.me/919921613113" target="_blank">Start Conversation</a>
 </section>
 
-<section class="divider reveal">
-  <h2 style="font-size:36px;text-align:center">Political Clients</h2>
-  <div class="flower">
-    <div class="flower-center">Leadership</div>
-    <div class="petal p1"><img src="assets/images/political/p1.jpg"></div>
-    <div class="petal p2"><img src="assets/images/political/p2.jpg"></div>
-    <div class="petal p3"><img src="assets/images/political/p3.jpg"></div>
-    <div class="petal p4"><img src="assets/images/political/p4.jpg"></div>
-  </div>
-</section>
+<footer>
+  © 2026 KEDARNATH ADVERTISING • Premium Marketing Agency
+</footer>
 
-<section id="contact" class="divider reveal">
-  <h2 style="font-size:36px">Contact</h2>
-  <form>
-    <input placeholder="Full Name" required>
-    <input placeholder="WhatsApp Number" required>
-    <input type="email" placeholder="Email Address" required>
-    <input placeholder="Business Name" required>
-    <select>
-      <option>Local Business</option><option>Brand</option>
-      <option>Startup</option><option>Coaching / Education</option>
-      <option>Public Figure</option>
-    </select>
-    <select>
-      <option>₹5,000 – ₹10,000</option>
-      <option>₹10,000 – ₹25,000</option>
-      <option>₹25,000 – ₹50,000</option>
-      <option>₹50,000+</option>
-    </select>
-    <textarea placeholder="Why should we work with you?"></textarea>
-    <button>Request Strategy Call</button>
-  </form>
-</section>
-
-<footer>© 2026 KEDARNATH ADVERTISING • Premium Marketing Agency</footer>
 <a class="whatsapp" href="https://wa.me/919921613113" target="_blank">WhatsApp</a>
 
 <script>
-function toggleMenu(){document.getElementById('menu').classList.toggle('active');}
-const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')})},{threshold:.15});
+function toggleMenu(){document.getElementById('menu').classList.toggle('active')}
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 
-/* MARKETING NETWORK BACKGROUND */
+/* Background marketing network animation */
 const canvas=document.getElementById('bgCanvas'),ctx=canvas.getContext('2d');
 let w,h,pts=[];
 function rs(){w=canvas.width=innerWidth;h=canvas.height=innerHeight}
@@ -307,10 +372,14 @@ for(let i=0;i<80;i++)pts.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.rand
   ctx.clearRect(0,0,w,h);
   for(let i=0;i<pts.length;i++){
     let p=pts[i];p.x+=p.vx;p.y+=p.vy;
-    if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+    if(p.x<0||p.x>w)p.vx*=-1;
+    if(p.y<0||p.y>h)p.vy*=-1;
     for(let j=i+1;j<pts.length;j++){
       let q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy);
-      if(d<140){ctx.strokeStyle=`rgba(201,162,77,${1-d/140})`;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}
+      if(d<140){
+        ctx.strokeStyle=`rgba(201,162,77,${1-d/140})`;
+        ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+      }
     }
   }
   requestAnimationFrame(anim);
@@ -318,4 +387,4 @@ for(let i=0;i<80;i++)pts.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.rand
 </script>
 
 </body>
-    </html>
+</html>
