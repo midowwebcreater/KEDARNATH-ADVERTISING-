@@ -2,268 +2,328 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>KEDARNATH ADVERTISING | Strategic Digital Growth Partner</title>
+<title>KEDARNATH ADVERTISING | Premium Growth Agency</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Kedarnath Advertising helps local businesses grow using smart digital marketing, strong creatives, and clear strategy.">
+<meta name="description" content="Kedarnath Advertising – Premium digital marketing, branding, and creative growth partner.">
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
   --bg:#0a0a0a;
-  --panel:#121212;
-  --card:#181818;
-  --text:#eaeaea;
+  --text:#f5f5f5;
   --muted:#9a9a9a;
-  --accent:#d4a24c;
+  --accent:#c9a24d;
+  --border:#1f1f1f;
 }
-
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-body{background:var(--bg);color:var(--text);line-height:1.6}
+body{background:var(--bg);color:var(--text);overflow-x:hidden}
+
+/* 3D CANVAS */
+#bg{
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  z-index:-1;
+}
 
 /* HEADER */
 header{
   position:fixed;top:0;width:100%;
-  padding:18px 60px;
-  background:rgba(0,0,0,0.85);
-  backdrop-filter:blur(10px);
+  padding:20px 80px;
   display:flex;justify-content:space-between;align-items:center;
+  background:rgba(0,0,0,.75);
+  backdrop-filter:blur(10px);
   z-index:1000
 }
-header h1{font-size:18px;letter-spacing:1px}
+header h1{font-size:15px;letter-spacing:2px}
 header h1 span{color:var(--accent)}
 header a{color:var(--text);text-decoration:none;font-size:14px}
 
-/* SECTIONS */
-section{padding:110px 60px;max-width:1200px;margin:auto}
+/* LAYOUT */
+section{max-width:1300px;margin:auto;padding:140px 80px}
 
 /* HERO */
 .hero{min-height:100vh;display:flex;align-items:center}
-.hero h2{font-size:52px;font-weight:700;line-height:1.15}
+.hero h2{
+  font-size:58px;
+  font-weight:700;
+  line-height:1.1;
+  max-width:760px
+}
 .hero h2 span{color:var(--accent)}
-.hero p{margin-top:22px;color:var(--muted);max-width:650px;font-size:17px}
-
-.btn{
+.hero p{
+  margin-top:28px;
+  font-size:18px;
+  max-width:650px;
+  color:var(--muted)
+}
+.hero a{
   display:inline-block;
-  margin-top:32px;
-  padding:16px 36px;
+  margin-top:46px;
+  padding:18px 50px;
   background:var(--accent);
   color:#000;
   font-weight:600;
-  border-radius:40px;
-  text-decoration:none;
-  font-size:15px;
-  transition:transform .25s ease, box-shadow .25s ease
-}
-.btn:hover{
-  transform:translateY(-2px);
-  box-shadow:0 12px 24px rgba(0,0,0,.35)
+  border-radius:50px;
+  text-decoration:none
 }
 
-/* PANELS */
-.panel{
-  background:var(--panel);
-  border-radius:18px;
-  padding:60px
-}
+/* DIVIDER */
+.divider{border-top:1px solid var(--border);padding-top:110px}
 
-/* GRID */
-.grid{
+/* SPLIT */
+.split{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:28px;
-  margin-top:40px
+  grid-template-columns:1fr 1fr;
+  gap:90px
 }
-.card{
-  background:var(--card);
-  padding:30px;
-  border-radius:14px;
-  transition:.35s ease
+.split h3{font-size:36px}
+.split p,.split li{color:var(--muted);font-size:17px}
+.split ul{margin-top:26px}
+.split li{margin-bottom:14px}
+
+/* SERVICES */
+.services-grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:50px
 }
-.card:hover{
-  transform:translateY(-8px);
-  box-shadow:0 20px 40px rgba(0,0,0,.4)
+.service{
+  border-top:1px solid var(--border);
+  padding-top:22px
 }
-.card h3{margin-bottom:8px;font-size:17px}
-.card p{font-size:14px;color:var(--muted)}
+.service h4{font-size:18px}
+.service p{margin-top:10px;color:var(--muted)}
+
+/* LOGO SLIDER */
+.logos{
+  overflow:hidden;
+  margin-top:80px
+}
+.logo-track{
+  display:flex;
+  gap:90px;
+  animation:scroll 35s linear infinite
+}
+.logo-track img{
+  height:60px;
+  opacity:.85
+}
+@keyframes scroll{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+/* POLITICAL FLOWER */
+.flower{
+  position:relative;
+  width:420px;
+  height:420px;
+  margin:120px auto
+}
+.flower-center{
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  font-weight:700;
+  letter-spacing:1px
+}
+.petal{
+  position:absolute;
+  width:110px;
+  text-align:center
+}
+.petal img{
+  width:90px;height:90px;
+  border-radius:50%;
+  border:3px solid var(--accent)
+}
+.p1{top:0;left:50%;transform:translateX(-50%)}
+.p2{right:0;top:50%;transform:translateY(-50%)}
+.p3{bottom:0;left:50%;transform:translateX(-50%)}
+.p4{left:0;top:50%;transform:translateY(-50%)}
 
 /* FORM */
-.form-title{font-size:34px;font-weight:700}
-.form-sub{color:var(--muted);margin:15px 0 40px}
-.form-section{margin-top:30px;font-size:14px;font-weight:600;color:var(--accent)}
-
-label{font-size:13px;font-weight:600}
+form{
+  max-width:650px
+}
 input,select,textarea{
   width:100%;
-  background:#1a1a1a;
-  border:1px solid #2a2a2a;
-  padding:14px;
-  margin-top:8px;
-  margin-bottom:24px;
-  border-radius:10px;
+  background:#121212;
+  border:1px solid var(--border);
+  padding:16px;
+  margin-bottom:26px;
   color:#fff;
-  font-size:14px
+  font-size:15px
 }
-textarea{min-height:110px}
-
-.submit{
+textarea{min-height:120px}
+button{
+  padding:18px 48px;
   background:var(--accent);
-  color:#000;
   border:none;
-  padding:16px 42px;
-  font-size:15px;
   font-weight:700;
-  border-radius:40px;
-  cursor:pointer;
-  transition:.25s
-}
-.submit:hover{
-  transform:translateY(-2px);
-  box-shadow:0 12px 24px rgba(0,0,0,.35)
+  cursor:pointer
 }
 
 /* FOOTER */
 footer{
+  border-top:1px solid var(--border);
+  padding:40px;
   text-align:center;
-  padding:30px;
-  background:#000;
   color:#777;
   font-size:13px
 }
 
-/* WHATSAPP */
-.whatsapp{
-  position:fixed;
-  right:24px;
-  bottom:24px;
-  background:#25d366;
-  color:#fff;
-  padding:14px 22px;
-  border-radius:40px;
-  font-weight:600;
-  text-decoration:none;
-  z-index:999
-}
-
 /* RESPONSIVE */
-@media(max-width:768px){
-  section{padding:90px 24px}
-  header{padding:16px 24px}
-  .hero h2{font-size:38px}
+@media(max-width:900px){
+  section{padding:110px 28px}
+  header{padding:18px 28px}
+  .split,.services-grid{grid-template-columns:1fr}
+  .hero h2{font-size:40px}
 }
 </style>
 </head>
 
 <body>
 
+<canvas id="bg"></canvas>
+
 <header>
   <h1>KEDARNATH <span>ADVERTISING</span></h1>
-  <a href="tel:9921613113">Call: 9921613113</a>
+  <a href="tel:9921613113">Call 9921613113</a>
 </header>
 
-<!-- HERO -->
 <section class="hero">
   <div>
-    <h2>We Don’t Run Ads.<br><span>We Build Businesses.</span></h2>
+    <h2>Premium Growth Partner<br><span>for Serious Businesses</span></h2>
     <p>
-      Kedarnath Advertising partners with local businesses and brands to deliver
-      measurable growth through strategic digital marketing, creative execution,
-      and clear planning.
+      We help local brands and businesses grow using strategy,
+      high-quality creatives, and disciplined digital execution.
     </p>
-    <a href="#inquiry" class="btn">Request Strategy Call</a>
+    <a href="#contact">Request Strategy Call</a>
   </div>
 </section>
 
-<!-- MISSION -->
-<section class="panel">
-  <h2 style="font-size:34px">Our Mission</h2>
-  <p style="margin-top:20px;color:var(--muted);max-width:750px;font-size:16px">
-    Our mission is simple and practical:  
-    <br><br>
-    Help local businesses grow using smart digital marketing,
-    strong creatives, and clear strategy.
+<section class="divider split">
+  <div>
+    <h3>Our Mission</h3>
+    <p>
+      Help local businesses grow using smart digital marketing,
+      strong creatives, and clear strategy.
+    </p>
+  </div>
+  <div>
+    <h3>Our Experience</h3>
+    <ul>
+      <li>Hands-on execution, not theory</li>
+      <li>Worked with businesses, schools, brands & service providers</li>
+      <li>Digital marketing + printing under one setup</li>
+      <li>Deep understanding of local customer psychology</li>
+    </ul>
+  </div>
+</section>
+
+<section class="divider">
+  <h3 style="font-size:36px">Our Services</h3>
+  <div class="services-grid">
+    <div class="service"><h4>Digital Marketing</h4><p>Strategy-led growth</p></div>
+    <div class="service"><h4>Content Creation</h4><p>Posts, reels, creatives</p></div>
+    <div class="service"><h4>Social Media Ads</h4><p>ROI-focused campaigns</p></div>
+    <div class="service"><h4>Social Media Management</h4><p>Consistent branding</p></div>
+    <div class="service"><h4>Graphic Design</h4><p>Premium visuals</p></div>
+    <div class="service"><h4>Video Editing</h4><p>High-impact edits</p></div>
+    <div class="service"><h4>Monthly Packages</h4><p>Long-term growth plans</p></div>
+  </div>
+</section>
+
+<section class="divider">
+  <h3 style="font-size:36px">Trusted By Clients</h3>
+  <div class="logos">
+    <div class="logo-track">
+      <img src="assets/logos/logo1.png">
+      <img src="assets/logos/logo2.png">
+      <img src="assets/logos/logo3.png">
+      <img src="assets/logos/logo4.png">
+      <img src="assets/logos/logo1.png">
+      <img src="assets/logos/logo2.png">
+    </div>
+  </div>
+</section>
+
+<section class="divider">
+  <h3 style="font-size:36px;text-align:center">Political Clients</h3>
+  <div class="flower">
+    <div class="flower-center">Leadership</div>
+    <div class="petal p1"><img src="assets/political/p1.jpg"></div>
+    <div class="petal p2"><img src="assets/political/p2.jpg"></div>
+    <div class="petal p3"><img src="assets/political/p3.jpg"></div>
+    <div class="petal p4"><img src="assets/political/p4.jpg"></div>
+  </div>
+</section>
+
+<section id="contact" class="divider">
+  <h3 style="font-size:36px">Let’s Work Together</h3>
+  <p style="color:var(--muted);margin:20px 0 50px">
+    We partner only with businesses serious about growth.
   </p>
-</section>
-
-<!-- SERVICES -->
-<section class="panel">
-  <h2 style="font-size:34px">Services</h2>
-  <div class="grid">
-    <div class="card"><h3>Digital Marketing</h3><p>Growth-focused marketing strategies.</p></div>
-    <div class="card"><h3>Social Media Management</h3><p>Consistent brand presence.</p></div>
-    <div class="card"><h3>Paid Ads & Lead Generation</h3><p>ROI-driven campaigns.</p></div>
-    <div class="card"><h3>Content Creation</h3><p>Posts, reels & creatives.</p></div>
-    <div class="card"><h3>Graphic Design</h3><p>Professional brand visuals.</p></div>
-    <div class="card"><h3>Video Editing</h3><p>High-impact video content.</p></div>
-    <div class="card"><h3>Monthly Packages</h3><p>Structured growth plans.</p></div>
-  </div>
-</section>
-
-<!-- INQUIRY -->
-<section id="inquiry" class="panel">
-  <div class="form-title">Let’s See If We’re a Fit</div>
-  <div class="form-sub">
-    We work with businesses serious about long-term growth and quality execution.
-  </div>
 
   <form>
-    <div class="form-section">Basic Information</div>
-    <label>Full Name *</label><input required>
-    <label>Mobile Number (WhatsApp Preferred) *</label><input required>
-    <label>Email Address *</label><input type="email" required>
+    <input placeholder="Full Name" required>
+    <input placeholder="WhatsApp Number" required>
+    <input placeholder="Email Address" type="email" required>
+    <input placeholder="Business Name" required>
 
-    <div class="form-section">Business Information</div>
-    <label>Business Name *</label><input required>
-    <label>Business Type</label>
     <select>
-      <option>Shop / Local Business</option>
+      <option>Local Business</option>
       <option>Brand</option>
       <option>Startup</option>
       <option>Coaching / Education</option>
-      <option>Political / Public Figure</option>
+      <option>Public Figure</option>
     </select>
-    <label>City / Area *</label><input required>
 
-    <div class="form-section">Requirements</div>
-    <textarea placeholder="What services are you looking for?"></textarea>
-
-    <div class="form-section">Monthly Budget</div>
     <select>
       <option>₹5,000 – ₹10,000</option>
       <option>₹10,000 – ₹25,000</option>
       <option>₹25,000 – ₹50,000</option>
       <option>₹50,000+</option>
-      <option>Not sure – need guidance</option>
     </select>
 
-    <div class="form-section">Final Question</div>
-    <label>Why should we work with you?</label>
-    <textarea></textarea>
-
-    <button class="submit">Request Strategy Call</button>
+    <textarea placeholder="Why should we work with you?"></textarea>
+    <button>Request Strategy Call</button>
   </form>
 </section>
 
 <footer>
-  © 2026 KEDARNATH ADVERTISING • Qualified leads contacted within 24 hours
+  © 2026 KEDARNATH ADVERTISING • Premium Growth Agency
 </footer>
 
-<a class="whatsapp" href="https://wa.me/919921613113" target="_blank">WhatsApp</a>
-
-<!-- ANIMATIONS -->
-<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
-<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+<!-- THREE.JS 3D BACKGROUND -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
 <script>
-gsap.from(".hero h2",{y:40,opacity:0,duration:1.2,ease:"power3.out"});
-gsap.from(".hero p",{y:20,opacity:0,delay:.3,duration:1});
-gsap.from(".btn",{y:20,opacity:0,delay:.6,duration:.8});
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(75,window.innerWidth/window.innerHeight,0.1,1000);
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById("bg"),alpha:true});
+renderer.setSize(window.innerWidth,window.innerHeight);
+camera.position.z=5;
 
-gsap.utils.toArray("section").forEach(sec=>{
-  gsap.from(sec,{
-    scrollTrigger:{trigger:sec,start:"top 85%"},
-    opacity:0,y:40,duration:1,ease:"power2.out"
-  });
-});
+const geometry=new THREE.TorusKnotGeometry(1,0.3,100,16);
+const material=new THREE.MeshStandardMaterial({color:0xc9a24d,wireframe:true});
+const torus=new THREE.Mesh(geometry,material);
+scene.add(torus);
+
+const light=new THREE.PointLight(0xffffff,1);
+light.position.set(5,5,5);
+scene.add(light);
+
+function animate(){
+  requestAnimationFrame(animate);
+  torus.rotation.x+=0.003;
+  torus.rotation.y+=0.002;
+  renderer.render(scene,camera);
+}
+animate();
 </script>
 
 </body>
