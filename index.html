@@ -3,12 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kedarnath Advertising | Digital Marketing Agency</title>
+<title>KEDARNATH ADVERTISING | Digital Marketing Agency</title>
 
 <!-- FAVICON -->
-<link rel="icon" href="/favicon.png" type="image/png" sizes="512x512">
-<link rel="shortcut icon" href="/favicon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
@@ -18,7 +17,6 @@
 --dark:#0f172a;
 --muted:#6b7280;
 --border:#e5e7eb;
---bg:#f7f8fa;
 }
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
 html{scroll-behavior:smooth}
@@ -30,24 +28,51 @@ linear-gradient(#ffffff,#f7f8fa);
 color:var(--dark);
 }
 
-/* HEADER */
+/* ================= HEADER ================= */
 header{
-position:fixed;top:0;width:100%;
+position:fixed;top:0;width:100%;z-index:1000;
 padding:16px 60px;
 display:flex;align-items:center;justify-content:space-between;
-background:rgba(255,255,255,.95);
+background:rgba(255,255,255,.96);
 backdrop-filter:blur(12px);
 border-bottom:1px solid var(--border);
-z-index:1000;
 }
-header img{height:42px}
+.brand{
+font-size:20px;font-weight:700;letter-spacing:1px;
+background:linear-gradient(270deg,#c9a24d,#000,#c9a24d);
+background-size:400% 400%;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:brandMove 6s ease infinite;
+}
+@keyframes brandMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
 nav a{
 margin-left:26px;
 font-size:13px;
 color:var(--muted);
 text-decoration:none;
 }
-nav a:hover{color:var(--dark)}
+nav a:hover{color:#000}
+
+/* HAMBURGER */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.hamburger span{width:24px;height:2px;background:#000}
+
+/* MOBILE MENU */
+.mobile-menu{
+position:fixed;top:70px;right:-100%;
+width:70%;height:100vh;background:#fff;
+padding:40px;transition:.4s;
+box-shadow:-20px 0 60px rgba(0,0,0,.15);
+}
+.mobile-menu a{
+display:block;margin-bottom:24px;
+font-size:16px;color:#000;text-decoration:none;
+}
 
 /* SECTIONS */
 section{max-width:1280px;margin:auto;padding:160px 60px}
@@ -68,75 +93,58 @@ box-shadow:0 16px 40px rgba(201,162,77,.35);
 }
 
 /* SERVICES */
-.services{
-display:grid;grid-template-columns:repeat(2,1fr);
-gap:36px;max-width:1000px;
-}
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:36px;max-width:1000px}
 .service{
 display:flex;gap:20px;padding:26px;
 background:#fff;border:1px solid var(--border);
-border-radius:18px;transition:.4s;
+border-radius:18px;transition:.4s
 }
-.service:hover{
-transform:translateY(-8px);
-box-shadow:0 22px 60px rgba(0,0,0,.12);
-}
+.service:hover{transform:translateY(-8px);box-shadow:0 22px 60px rgba(0,0,0,.12)}
 .icon{
 width:64px;height:64px;border-radius:16px;
-display:flex;align-items:center;justify-content:center;
-font-size:26px;
-box-shadow:0 12px 30px rgba(0,0,0,.2);
+display:flex;align-items:center;justify-content:center;font-size:26px
 }
-.g1{background:linear-gradient(135deg,#fceabb,#f8b500)}
-.g2{background:linear-gradient(135deg,#e0c3fc,#8ec5fc)}
-.g3{background:linear-gradient(135deg,#f093fb,#f5576c)}
-.g4{background:linear-gradient(135deg,#cfd9df,#e2ebf0)}
-.g5{background:linear-gradient(135deg,#a1c4fd,#c2e9fb)}
-.g6{background:linear-gradient(135deg,#f6d365,#fda085)}
-.g7{background:linear-gradient(135deg,#d4fc79,#96e6a1)}
-.g8{background:linear-gradient(135deg,#ffe259,#ffa751)}
+.g1{background:#fceabb}.g2{background:#e0c3fc}.g3{background:#f093fb}.g4{background:#cfd9df}
+.g5{background:#a1c4fd}.g6{background:#f6d365}.g7{background:#d4fc79}.g8{background:#ffe259}
 
 /* PORTFOLIO */
 .filters button{
 padding:10px 22px;border-radius:30px;
 border:1px solid var(--border);background:#fff;
-margin-right:10px;cursor:pointer;
+margin-right:10px;cursor:pointer
 }
 .filters .active{background:var(--accent)}
 .portfolio{
 display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:26px;margin-top:40px;
+gap:26px;margin-top:40px
 }
 .work{
 background:#fff;border:1px solid var(--border);
-border-radius:16px;overflow:hidden;
-aspect-ratio:1/1;
+border-radius:16px;overflow:hidden;aspect-ratio:1/1
 }
 .work img,.work video{width:100%;height:100%;object-fit:cover}
 .video-cover{
 height:100%;background:#000;color:#fff;
 display:flex;align-items:center;justify-content:center;
-font-size:48px;cursor:pointer;
+font-size:48px;cursor:pointer
 }
 
-/* POLITICAL CLIENTS GRID */
+/* POLITICAL */
 .political-grid{
 display:grid;grid-template-columns:repeat(3,1fr);
-gap:30px;margin-top:40px;
+gap:30px;margin-top:40px
 }
 .political-grid img{
 width:100%;aspect-ratio:1/1;object-fit:contain;
 background:#fff;padding:14px;border-radius:16px;
-box-shadow:0 12px 30px rgba(0,0,0,.12);
-transition:.3s;
+box-shadow:0 12px 30px rgba(0,0,0,.12)
 }
-.political-grid img:hover{transform:scale(1.05)}
 
 /* CLIENTS */
 .marquee{overflow:hidden}
 .track{
 display:flex;gap:50px;width:max-content;
-animation:scroll 35s linear infinite;
+animation:scroll 35s linear infinite
 }
 @keyframes scroll{to{transform:translateX(-50%)}}
 .track img{height:60px}
@@ -144,16 +152,16 @@ animation:scroll 35s linear infinite;
 /* FORM */
 form{
 background:#fff;padding:60px;
-border-radius:22px;border:1px solid var(--border);
+border-radius:22px;border:1px solid var(--border)
 }
 input,select,textarea{
 width:100%;padding:14px;margin-bottom:16px;
-border:1px solid var(--border);border-radius:8px;
+border:1px solid var(--border);border-radius:8px
 }
 button{
 width:100%;padding:16px;
 background:var(--accent);border:none;
-border-radius:40px;font-weight:700;
+border-radius:40px;font-weight:700
 }
 
 /* WHATSAPP */
@@ -162,12 +170,12 @@ position:fixed;right:20px;bottom:20px;
 width:56px;height:56px;background:#25D366;
 color:#fff;border-radius:50%;
 display:flex;align-items:center;justify-content:center;
-font-size:26px;text-decoration:none;
-box-shadow:0 10px 30px rgba(0,0,0,.3);
+font-size:26px;text-decoration:none
 }
 
 /* RESPONSIVE */
 @media(max-width:900px){
+nav{display:none}.hamburger{display:flex}
 section{padding:120px 24px}
 h1{font-size:42px}
 .services{grid-template-columns:1fr}
@@ -179,22 +187,31 @@ h1{font-size:42px}
 <body>
 
 <header>
-<img src="logo-1.png" alt="Kedarnath Advertising">
-<nav>
-<a href="#services">Services</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#political">Political</a>
-<a href="#clients">Clients</a>
-<a href="#contact">Inquiry</a>
-</nav>
+  <div class="brand">KEDARNATH ADVERTISING</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#political">Political</a>
+    <a href="#clients">Clients</a>
+    <a href="#contact">Inquiry</a>
+  </nav>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
 </header>
 
-<section class="hero">
-<div>
-<h1>We Help Local Businesses<br><span>Get More Customers Online & Offline</span></h1>
-<p>Smart digital marketing, powerful creatives, and clear growth strategy.</p>
-<a href="#contact" class="cta">Request Strategy Call</a>
+<div class="mobile-menu" id="menu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#portfolio" onclick="toggleMenu()">Portfolio</a>
+  <a href="#political" onclick="toggleMenu()">Political</a>
+  <a href="#clients" onclick="toggleMenu()">Clients</a>
+  <a href="#contact" onclick="toggleMenu()">Inquiry</a>
 </div>
+
+<section class="hero">
+  <div>
+    <h1>We Help Local Businesses<br><span>Get More Customers Online & Offline</span></h1>
+    <p>Smart digital marketing, powerful creatives, and clear growth strategy.</p>
+    <a href="#contact" class="cta">Request Strategy Call</a>
+  </div>
 </section>
 
 <section id="services" class="divider">
@@ -224,12 +241,9 @@ h1{font-size:42px}
 <section id="political" class="divider">
 <h2>Political Clients</h2>
 <div class="political-grid">
-<img src="political-1.jpg">
-<img src="political-2.jpg">
-<img src="political-3.jpg">
-<img src="political-4.jpg">
-<img src="political-5.jpg">
-<img src="political-6.jpg">
+<img src="political-1.jpg"><img src="political-2.jpg">
+<img src="political-3.jpg"><img src="political-4.jpg">
+<img src="political-5.jpg"><img src="political-6.jpg">
 </div>
 </section>
 
@@ -247,13 +261,10 @@ h1{font-size:42px}
 <section id="contact" class="divider">
 <h2>Start a Project</h2>
 <form id="leadForm">
-
-<h3>Basic Info</h3>
 <input placeholder="Full Name *" required>
 <input placeholder="Mobile Number (WhatsApp Preferred) *" required>
 <input type="email" placeholder="Email Address *" required>
 
-<h3>Business Info</h3>
 <input placeholder="Business Name *" required>
 <select required>
 <option value="">Business Type</option>
@@ -265,7 +276,6 @@ h1{font-size:42px}
 </select>
 <input placeholder="City / Area *" required>
 
-<h3>Services Needed</h3>
 <label><input type="checkbox"> Social Media Management</label><br>
 <label><input type="checkbox"> Ads / Lead Generation</label><br>
 <label><input type="checkbox"> Graphic Design</label><br>
@@ -274,7 +284,6 @@ h1{font-size:42px}
 
 <textarea placeholder="What result do you expect?" required></textarea>
 
-<h3>Monthly Budget</h3>
 <select required>
 <option>₹5,000 – ₹10,000</option>
 <option>₹10,000 – ₹25,000</option>
@@ -283,7 +292,6 @@ h1{font-size:42px}
 <option>Not Sure (Educate Me)</option>
 </select>
 
-<h3>Timeline</h3>
 <select required>
 <option>Immediately</option>
 <option>Within 7 days</option>
@@ -291,13 +299,12 @@ h1{font-size:42px}
 <option>Just exploring</option>
 </select>
 
-<h3>Final Question</h3>
 <textarea placeholder="Why should we work with you?" required></textarea>
 
 <button type="submit">Get My Business Growing</button>
 </form>
 
-<div id="thankYou" style="display:none;margin-top:30px;">
+<div id="thankYou" style="display:none;margin-top:30px">
 <h3>Thank you!</h3>
 <p>We will contact you within 24 hours.</p>
 <a href="https://wa.me/919921613113" class="cta">Chat on WhatsApp</a>
@@ -312,7 +319,7 @@ h1{font-size:42px}
 
 <script>
 const DATA={
-all:['reel-1m.mp4','reel-2m.mp4','social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg'],
+all:['reel-1m.mp4','reel-2m.mp4','social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg','ads-1.jpg','ads-2.jpg','print-1.jpg','print-2.jpg'],
 reels:['reel-1m.mp4','reel-2m.mp4'],
 social:['social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg']
 };
@@ -330,11 +337,16 @@ box.innerHTML+=`<div class="work"><img src="${f}"></div>`;
 });
 }
 loadWork('all');
+
 document.getElementById('leadForm').addEventListener('submit',function(e){
 e.preventDefault();
 this.style.display='none';
 document.getElementById('thankYou').style.display='block';
 });
+function toggleMenu(){
+const m=document.getElementById('menu');
+m.style.right=m.style.right==='0px'?' -100%':'0px';
+}
 </script>
 
 </body>
