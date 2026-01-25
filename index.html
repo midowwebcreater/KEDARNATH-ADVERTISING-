@@ -68,7 +68,7 @@ font-weight:800;text-decoration:none;
 box-shadow:0 16px 40px rgba(201,162,77,.35)
 }
 
-/* SERVICES (8) */
+/* SERVICES */
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;max-width:1000px}
 .service{display:flex;gap:18px;padding:26px;background:#fff;border:1px solid var(--border);border-radius:18px}
 .icon{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px}
@@ -83,7 +83,7 @@ box-shadow:0 16px 40px rgba(201,162,77,.35)
 .work img,.work video{width:100%;height:100%;object-fit:cover}
 .video-cover{height:100%;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-size:48px;cursor:pointer}
 
-/* POLITICAL (9) */
+/* POLITICAL */
 .political-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px}
 .political-grid img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;padding:14px;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
 
@@ -251,7 +251,7 @@ h1{font-size:42px}
 
 <textarea id="reason" placeholder="Why should we work with you?" required></textarea>
 
-<button type="submit">Get My Business Growing</button>
+<button type="submit">Submit</button>
 </form>
 </section>
 
@@ -259,7 +259,7 @@ h1{font-size:42px}
 <a href="https://wa.me/919921613113" class="whatsapp">💬</a>
 
 <script>
-/* PORTFOLIO DATA (exact filenames) */
+/* PORTFOLIO DATA */
 const DATA={
 all:['reel-1m.mp4','reel-2m.mp4','social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg','ads-1.jpg','ads-2.jpg','print-1.jpg','print-2.jpg'],
 reels:['reel-1m.mp4','reel-2m.mp4'],
@@ -279,9 +279,10 @@ box.innerHTML+=`<div class="work"><img src="${f}"></div>`;
 }
 loadWork('all');
 
-/* INQUIRY → WHATSAPP (STABLE) */
+/* INQUIRY → WHATSAPP (NO POPUP BLOCK) */
 document.getElementById("leadForm").addEventListener("submit",function(e){
 e.preventDefault();
+
 const nameVal=document.getElementById("name").value.trim();
 const phoneVal=document.getElementById("phone").value.trim();
 const emailVal=document.getElementById("email").value.trim();
@@ -292,33 +293,40 @@ const goalVal=document.getElementById("goal").value.trim();
 const budgetVal=document.getElementById("budget").value;
 const timelineVal=document.getElementById("timeline").value;
 const reasonVal=document.getElementById("reason").value.trim();
+
 let services=[];
 document.querySelectorAll('#leadForm input[type="checkbox"]:checked').forEach(cb=>services.push(cb.value));
-const msg=`📩 *New Inquiry – KEDARNATH ADVERTISING*
 
-👤 Name: ${nameVal}
-📞 Mobile: ${phoneVal}
-📧 Email: ${emailVal}
+const msg=`📩 New Inquiry – KEDARNATH ADVERTISING
 
-🏢 Business: ${businessVal}
-📌 Type: ${typeVal}
-📍 City: ${cityVal}
+Name: ${nameVal}
+Mobile: ${phoneVal}
+Email: ${emailVal}
 
-🛠 Services:
+Business: ${businessVal}
+Type: ${typeVal}
+City: ${cityVal}
+
+Services:
 ${services.join(", ")||"Not selected"}
 
-🎯 Goal:
+Goal:
 ${goalVal}
 
-💰 Budget: ${budgetVal}
-⏳ Timeline: ${timelineVal}
+Budget: ${budgetVal}
+Timeline: ${timelineVal}
 
-🤝 Reason:
+Reason:
 ${reasonVal}
 `;
-window.open("https://wa.me/919921613113?text="+encodeURIComponent(msg),"_blank");
+
+window.location.href="https://wa.me/919921613113?text="+encodeURIComponent(msg);
 });
-function toggleMenu(){const m=document.getElementById('menu');m.style.right=(m.style.right==="0px")?"-100%":"0px";}
+
+function toggleMenu(){
+const m=document.getElementById('menu');
+m.style.right=(m.style.right==="0px")?"-100%":"0px";
+}
 </script>
 
 </body>
