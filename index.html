@@ -32,8 +32,7 @@ color:var(--dark);
 
 /* HEADER */
 header{
-position:fixed;
-top:0;width:100%;
+position:fixed;top:0;width:100%;
 padding:16px 60px;
 display:flex;align-items:center;justify-content:space-between;
 background:rgba(255,255,255,.95);
@@ -53,7 +52,7 @@ nav a:hover{color:var(--dark)}
 /* SECTIONS */
 section{max-width:1280px;margin:auto;padding:160px 60px}
 .divider{border-top:1px solid var(--border);padding-top:120px}
-h1{font-size:58px;line-height:1.05}
+h1{font-size:56px;line-height:1.05}
 h2{font-size:38px;margin-bottom:40px}
 p{color:var(--muted);line-height:1.6}
 
@@ -61,39 +60,29 @@ p{color:var(--muted);line-height:1.6}
 .hero{min-height:90vh;display:flex;align-items:center}
 .hero span{color:var(--accent)}
 .cta{
-display:inline-block;
-margin-top:40px;
-padding:16px 50px;
-border-radius:40px;
-background:var(--accent);
-color:#000;
-font-weight:600;
-text-decoration:none;
+display:inline-block;margin-top:40px;
+padding:16px 50px;border-radius:40px;
+background:var(--accent);color:#000;
+font-weight:600;text-decoration:none;
 box-shadow:0 16px 40px rgba(201,162,77,.35);
 }
 
 /* SERVICES */
 .services{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:36px;
-max-width:1000px;
+display:grid;grid-template-columns:repeat(2,1fr);
+gap:36px;max-width:1000px;
 }
 .service{
-display:flex;gap:20px;
-padding:26px;
-background:#fff;
-border:1px solid var(--border);
-border-radius:18px;
-transition:.4s;
+display:flex;gap:20px;padding:26px;
+background:#fff;border:1px solid var(--border);
+border-radius:18px;transition:.4s;
 }
 .service:hover{
 transform:translateY(-8px);
 box-shadow:0 22px 60px rgba(0,0,0,.12);
 }
 .icon{
-width:64px;height:64px;
-border-radius:16px;
+width:64px;height:64px;border-radius:16px;
 display:flex;align-items:center;justify-content:center;
 font-size:26px;
 box-shadow:0 12px 30px rgba(0,0,0,.2);
@@ -109,45 +98,44 @@ box-shadow:0 12px 30px rgba(0,0,0,.2);
 
 /* PORTFOLIO */
 .filters button{
-padding:10px 22px;
-border-radius:30px;
-border:1px solid var(--border);
-background:#fff;
-margin-right:10px;
-cursor:pointer;
+padding:10px 22px;border-radius:30px;
+border:1px solid var(--border);background:#fff;
+margin-right:10px;cursor:pointer;
 }
 .filters .active{background:var(--accent)}
 .portfolio{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:26px;
-margin-top:40px;
+display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:26px;margin-top:40px;
 }
 .work{
-background:#fff;
-border:1px solid var(--border);
-border-radius:16px;
-overflow:hidden;
+background:#fff;border:1px solid var(--border);
+border-radius:16px;overflow:hidden;
 aspect-ratio:1/1;
 }
-.work img,.work video{
-width:100%;height:100%;
-object-fit:cover;
-}
+.work img,.work video{width:100%;height:100%;object-fit:cover}
 .video-cover{
-height:100%;
-background:#000;
-color:#fff;
+height:100%;background:#000;color:#fff;
 display:flex;align-items:center;justify-content:center;
-font-size:48px;
-cursor:pointer;
+font-size:48px;cursor:pointer;
 }
+
+/* POLITICAL CLIENTS GRID */
+.political-grid{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:30px;margin-top:40px;
+}
+.political-grid img{
+width:100%;aspect-ratio:1/1;object-fit:contain;
+background:#fff;padding:14px;border-radius:16px;
+box-shadow:0 12px 30px rgba(0,0,0,.12);
+transition:.3s;
+}
+.political-grid img:hover{transform:scale(1.05)}
 
 /* CLIENTS */
 .marquee{overflow:hidden}
 .track{
-display:flex;gap:50px;
-width:max-content;
+display:flex;gap:50px;width:max-content;
 animation:scroll 35s linear infinite;
 }
 @keyframes scroll{to{transform:translateX(-50%)}}
@@ -155,38 +143,26 @@ animation:scroll 35s linear infinite;
 
 /* FORM */
 form{
-background:#fff;
-padding:60px;
-border-radius:22px;
-border:1px solid var(--border);
+background:#fff;padding:60px;
+border-radius:22px;border:1px solid var(--border);
 }
 input,select,textarea{
-width:100%;
-padding:14px;
-margin-bottom:16px;
-border:1px solid var(--border);
-border-radius:8px;
+width:100%;padding:14px;margin-bottom:16px;
+border:1px solid var(--border);border-radius:8px;
 }
 button{
-width:100%;
-padding:16px;
-background:var(--accent);
-border:none;
-border-radius:40px;
-font-weight:700;
+width:100%;padding:16px;
+background:var(--accent);border:none;
+border-radius:40px;font-weight:700;
 }
 
 /* WHATSAPP */
 .whatsapp{
-position:fixed;
-right:20px;bottom:20px;
-width:56px;height:56px;
-background:#25D366;
-color:#fff;
-border-radius:50%;
+position:fixed;right:20px;bottom:20px;
+width:56px;height:56px;background:#25D366;
+color:#fff;border-radius:50%;
 display:flex;align-items:center;justify-content:center;
-font-size:26px;
-text-decoration:none;
+font-size:26px;text-decoration:none;
 box-shadow:0 10px 30px rgba(0,0,0,.3);
 }
 
@@ -195,6 +171,7 @@ box-shadow:0 10px 30px rgba(0,0,0,.3);
 section{padding:120px 24px}
 h1{font-size:42px}
 .services{grid-template-columns:1fr}
+.political-grid{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -206,6 +183,7 @@ h1{font-size:42px}
 <nav>
 <a href="#services">Services</a>
 <a href="#portfolio">Portfolio</a>
+<a href="#political">Political</a>
 <a href="#clients">Clients</a>
 <a href="#contact">Inquiry</a>
 </nav>
@@ -222,14 +200,14 @@ h1{font-size:42px}
 <section id="services" class="divider">
 <h2>Services</h2>
 <div class="services">
-<div class="service"><div class="icon g1">📈</div><div><b>Digital Marketing</b></div></div>
-<div class="service"><div class="icon g2">✍️</div><div><b>Content Creation</b></div></div>
-<div class="service"><div class="icon g3">🎯</div><div><b>Social Media Ads</b></div></div>
-<div class="service"><div class="icon g4">📱</div><div><b>Social Media Management</b></div></div>
-<div class="service"><div class="icon g5">🎨</div><div><b>Graphic Design</b></div></div>
-<div class="service"><div class="icon g6">🎬</div><div><b>Video Editing</b></div></div>
-<div class="service"><div class="icon g7">📦</div><div><b>Monthly Packages</b></div></div>
-<div class="service"><div class="icon g8">📣</div><div><b>Political Campaigns</b></div></div>
+<div class="service"><div class="icon g1">📈</div><b>Digital Marketing</b></div>
+<div class="service"><div class="icon g2">✍️</div><b>Content Creation</b></div>
+<div class="service"><div class="icon g3">🎯</div><b>Social Media Ads</b></div>
+<div class="service"><div class="icon g4">📱</div><b>Social Media Management</b></div>
+<div class="service"><div class="icon g5">🎨</div><b>Graphic Design</b></div>
+<div class="service"><div class="icon g6">🎬</div><b>Video Editing</b></div>
+<div class="service"><div class="icon g7">📦</div><b>Monthly Packages</b></div>
+<div class="service"><div class="icon g8">📣</div><b>Political Campaigns</b></div>
 </div>
 </section>
 
@@ -243,6 +221,18 @@ h1{font-size:42px}
 <div class="portfolio" id="portfolioBox"></div>
 </section>
 
+<section id="political" class="divider">
+<h2>Political Clients</h2>
+<div class="political-grid">
+<img src="political-1.jpg">
+<img src="political-2.jpg">
+<img src="political-3.jpg">
+<img src="political-4.jpg">
+<img src="political-5.jpg">
+<img src="political-6.jpg">
+</div>
+</section>
+
 <section id="clients" class="divider">
 <h2>Our Clients</h2>
 <div class="marquee">
@@ -252,32 +242,66 @@ h1{font-size:42px}
 <img src="logo-1.png">
 </div>
 </div>
-<div class="marquee" style="margin-top:30px">
-<div class="track" style="animation-direction:reverse">
-<img src="logo-6.png"><img src="logo-5.png"><img src="logo-4.png">
-<img src="logo-3.png"><img src="logo-2.png"><img src="logo-6.png">
-</div>
-</div>
 </section>
 
 <section id="contact" class="divider">
 <h2>Start a Project</h2>
-<form>
-<input placeholder="Full Name*" required>
-<input placeholder="Mobile Number*" required>
-<input placeholder="Email Address*" required>
+<form id="leadForm">
 
+<h3>Basic Info</h3>
+<input placeholder="Full Name *" required>
+<input placeholder="Mobile Number (WhatsApp Preferred) *" required>
+<input type="email" placeholder="Email Address *" required>
+
+<h3>Business Info</h3>
+<input placeholder="Business Name *" required>
 <select required>
-<option value="">Monthly Budget</option>
+<option value="">Business Type</option>
+<option>Shop / Local Business</option>
+<option>Brand</option>
+<option>Political / Public Figure</option>
+<option>Coaching / Education</option>
+<option>Startup</option>
+</select>
+<input placeholder="City / Area *" required>
+
+<h3>Services Needed</h3>
+<label><input type="checkbox"> Social Media Management</label><br>
+<label><input type="checkbox"> Ads / Lead Generation</label><br>
+<label><input type="checkbox"> Graphic Design</label><br>
+<label><input type="checkbox"> Video / Reels Editing</label><br>
+<label><input type="checkbox"> Printing & Branding</label>
+
+<textarea placeholder="What result do you expect?" required></textarea>
+
+<h3>Monthly Budget</h3>
+<select required>
 <option>₹5,000 – ₹10,000</option>
 <option>₹10,000 – ₹25,000</option>
 <option>₹25,000 – ₹50,000</option>
 <option>₹50,000+</option>
+<option>Not Sure (Educate Me)</option>
 </select>
 
+<h3>Timeline</h3>
+<select required>
+<option>Immediately</option>
+<option>Within 7 days</option>
+<option>This month</option>
+<option>Just exploring</option>
+</select>
+
+<h3>Final Question</h3>
 <textarea placeholder="Why should we work with you?" required></textarea>
-<button>Get My Business Growing</button>
+
+<button type="submit">Get My Business Growing</button>
 </form>
+
+<div id="thankYou" style="display:none;margin-top:30px;">
+<h3>Thank you!</h3>
+<p>We will contact you within 24 hours.</p>
+<a href="https://wa.me/919921613113" class="cta">Chat on WhatsApp</a>
+</div>
 </section>
 
 <footer style="text-align:center;padding:40px;color:#777">
@@ -288,15 +312,10 @@ h1{font-size:42px}
 
 <script>
 const DATA={
+all:['reel-1m.mp4','reel-2m.mp4','social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg'],
 reels:['reel-1m.mp4','reel-2m.mp4'],
-social:['social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg'],
-all:[
-'reel-1m.mp4','reel-2m.mp4',
-'social-1.jpg','social-2.jpg',
-'design-1.jpg','design-2.jpg'
-]
+social:['social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg']
 };
-
 function loadWork(type,btn){
 document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
 btn.classList.add('active');
@@ -311,6 +330,11 @@ box.innerHTML+=`<div class="work"><img src="${f}"></div>`;
 });
 }
 loadWork('all');
+document.getElementById('leadForm').addEventListener('submit',function(e){
+e.preventDefault();
+this.style.display='none';
+document.getElementById('thankYou').style.display='block';
+});
 </script>
 
 </body>
