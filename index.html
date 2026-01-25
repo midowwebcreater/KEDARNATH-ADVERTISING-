@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KEDARNATH ADVERTISING | Digital Marketing Agency</title>
 
-<!-- FAVICON -->
-<link rel="icon" href="favicon.png" type="image/png">
+<!-- FINAL FAVICON FIX -->
+<link rel="icon" type="image/png" href="favicon.png?v=2">
+<link rel="shortcut icon" type="image/png" href="favicon.png?v=2">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -303,12 +304,6 @@ h1{font-size:42px}
 
 <button type="submit">Get My Business Growing</button>
 </form>
-
-<div id="thankYou" style="display:none;margin-top:30px">
-<h3>Thank you!</h3>
-<p>We will contact you within 24 hours.</p>
-<a href="https://wa.me/919921613113" class="cta">Chat on WhatsApp</a>
-</div>
 </section>
 
 <footer style="text-align:center;padding:40px;color:#777">
@@ -338,14 +333,24 @@ box.innerHTML+=`<div class="work"><img src="${f}"></div>`;
 }
 loadWork('all');
 
+/* WHATSAPP SUBMIT */
 document.getElementById('leadForm').addEventListener('submit',function(e){
 e.preventDefault();
-this.style.display='none';
-document.getElementById('thankYou').style.display='block';
+const fields=this.querySelectorAll('input,select,textarea');
+let msg="*New Inquiry – Kedarnath Advertising*%0A%0A";
+fields.forEach(f=>{
+if(f.type==="checkbox" && f.checked){
+msg+=`• ${f.parentElement.innerText.trim()}%0A`;
+}else if(f.value && f.type!=="checkbox"){
+msg+=`${f.placeholder || "Field"}: ${f.value}%0A`;
+}
 });
+window.open("https://wa.me/919921613113?text="+msg,"_blank");
+});
+
 function toggleMenu(){
 const m=document.getElementById('menu');
-m.style.right=m.style.right==='0px'?' -100%':'0px';
+m.style.right = m.style.right==="0px" ? "-100%" : "0px";
 }
 </script>
 
