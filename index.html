@@ -1,79 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KEDARNATH ADVERTISING | Digital Marketing Agency</title>
 
-<!-- FINAL FAVICON FIX -->
-<link rel="icon" type="image/png" href="favicon.png?v=2">
-<link rel="shortcut icon" type="image/png" href="favicon.png?v=2">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- FAVICON (CACHE BYPASS) -->
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png?v=4">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon.png?v=4">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
+<meta name="theme-color" content="#c9a24d">
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root{
---accent:#c9a24d;
---dark:#0f172a;
---muted:#6b7280;
---border:#e5e7eb;
-}
+:root{--accent:#c9a24d;--dark:#0f172a;--muted:#6b7280;--border:#e5e7eb}
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,sans-serif}
 html{scroll-behavior:smooth}
 body{
 background:
 radial-gradient(circle at 20% 20%, rgba(201,162,77,.18), transparent 40%),
 radial-gradient(circle at 80% 80%, rgba(201,162,77,.12), transparent 45%),
-linear-gradient(#ffffff,#f7f8fa);
-color:var(--dark);
+linear-gradient(#fff,#f7f8fa);
+color:var(--dark)
 }
 
-/* ================= HEADER ================= */
+/* HEADER */
 header{
 position:fixed;top:0;width:100%;z-index:1000;
-padding:16px 60px;
-display:flex;align-items:center;justify-content:space-between;
-background:rgba(255,255,255,.96);
-backdrop-filter:blur(12px);
-border-bottom:1px solid var(--border);
+padding:16px 60px;display:flex;align-items:center;justify-content:space-between;
+background:rgba(255,255,255,.96);backdrop-filter:blur(12px);
+border-bottom:1px solid var(--border)
 }
 .brand{
 font-size:20px;font-weight:700;letter-spacing:1px;
 background:linear-gradient(270deg,#c9a24d,#000,#c9a24d);
 background-size:400% 400%;
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-animation:brandMove 6s ease infinite;
+-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+animation:brandMove 6s ease infinite
 }
-@keyframes brandMove{
-0%{background-position:0% 50%}
-50%{background-position:100% 50%}
-100%{background-position:0% 50%}
-}
-nav a{
-margin-left:26px;
-font-size:13px;
-color:var(--muted);
-text-decoration:none;
-}
+@keyframes brandMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+nav a{margin-left:26px;font-size:13px;color:var(--muted);text-decoration:none}
 nav a:hover{color:#000}
 
 /* HAMBURGER */
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer}
 .hamburger span{width:24px;height:2px;background:#000}
-
-/* MOBILE MENU */
 .mobile-menu{
 position:fixed;top:70px;right:-100%;
-width:70%;height:100vh;background:#fff;
-padding:40px;transition:.4s;
-box-shadow:-20px 0 60px rgba(0,0,0,.15);
+width:70%;height:100vh;background:#fff;padding:40px;transition:.4s;
+box-shadow:-20px 0 60px rgba(0,0,0,.15)
 }
-.mobile-menu a{
-display:block;margin-bottom:24px;
-font-size:16px;color:#000;text-decoration:none;
-}
+.mobile-menu a{display:block;margin-bottom:24px;font-size:16px;color:#000;text-decoration:none}
 
 /* SECTIONS */
 section{max-width:1280px;margin:auto;padding:160px 60px}
@@ -85,94 +63,41 @@ p{color:var(--muted);line-height:1.6}
 /* HERO */
 .hero{min-height:90vh;display:flex;align-items:center}
 .hero span{color:var(--accent)}
-.cta{
-display:inline-block;margin-top:40px;
-padding:16px 50px;border-radius:40px;
-background:var(--accent);color:#000;
-font-weight:600;text-decoration:none;
-box-shadow:0 16px 40px rgba(201,162,77,.35);
-}
+.cta{display:inline-block;margin-top:40px;padding:16px 50px;border-radius:40px;background:var(--accent);color:#000;font-weight:600;text-decoration:none;box-shadow:0 16px 40px rgba(201,162,77,.35)}
 
 /* SERVICES */
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:36px;max-width:1000px}
-.service{
-display:flex;gap:20px;padding:26px;
-background:#fff;border:1px solid var(--border);
-border-radius:18px;transition:.4s
-}
+.service{display:flex;gap:20px;padding:26px;background:#fff;border:1px solid var(--border);border-radius:18px;transition:.4s}
 .service:hover{transform:translateY(-8px);box-shadow:0 22px 60px rgba(0,0,0,.12)}
-.icon{
-width:64px;height:64px;border-radius:16px;
-display:flex;align-items:center;justify-content:center;font-size:26px
-}
+.icon{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px}
 .g1{background:#fceabb}.g2{background:#e0c3fc}.g3{background:#f093fb}.g4{background:#cfd9df}
 .g5{background:#a1c4fd}.g6{background:#f6d365}.g7{background:#d4fc79}.g8{background:#ffe259}
 
 /* PORTFOLIO */
-.filters button{
-padding:10px 22px;border-radius:30px;
-border:1px solid var(--border);background:#fff;
-margin-right:10px;cursor:pointer
-}
+.filters button{padding:10px 22px;border-radius:30px;border:1px solid var(--border);background:#fff;margin-right:10px;cursor:pointer}
 .filters .active{background:var(--accent)}
-.portfolio{
-display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:26px;margin-top:40px
-}
-.work{
-background:#fff;border:1px solid var(--border);
-border-radius:16px;overflow:hidden;aspect-ratio:1/1
-}
+.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:40px}
+.work{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;aspect-ratio:1/1}
 .work img,.work video{width:100%;height:100%;object-fit:cover}
-.video-cover{
-height:100%;background:#000;color:#fff;
-display:flex;align-items:center;justify-content:center;
-font-size:48px;cursor:pointer
-}
+.video-cover{height:100%;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-size:48px;cursor:pointer}
 
 /* POLITICAL */
-.political-grid{
-display:grid;grid-template-columns:repeat(3,1fr);
-gap:30px;margin-top:40px
-}
-.political-grid img{
-width:100%;aspect-ratio:1/1;object-fit:contain;
-background:#fff;padding:14px;border-radius:16px;
-box-shadow:0 12px 30px rgba(0,0,0,.12)
-}
+.political-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
+.political-grid img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;padding:14px;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
 
 /* CLIENTS */
 .marquee{overflow:hidden}
-.track{
-display:flex;gap:50px;width:max-content;
-animation:scroll 35s linear infinite
-}
+.track{display:flex;gap:50px;width:max-content;animation:scroll 35s linear infinite}
 @keyframes scroll{to{transform:translateX(-50%)}}
 .track img{height:60px}
 
 /* FORM */
-form{
-background:#fff;padding:60px;
-border-radius:22px;border:1px solid var(--border)
-}
-input,select,textarea{
-width:100%;padding:14px;margin-bottom:16px;
-border:1px solid var(--border);border-radius:8px
-}
-button{
-width:100%;padding:16px;
-background:var(--accent);border:none;
-border-radius:40px;font-weight:700
-}
+form{background:#fff;padding:60px;border-radius:22px;border:1px solid var(--border)}
+input,select,textarea{width:100%;padding:14px;margin-bottom:16px;border:1px solid var(--border);border-radius:8px}
+button{width:100%;padding:16px;background:var(--accent);border:none;border-radius:40px;font-weight:700}
 
-/* WHATSAPP */
-.whatsapp{
-position:fixed;right:20px;bottom:20px;
-width:56px;height:56px;background:#25D366;
-color:#fff;border-radius:50%;
-display:flex;align-items:center;justify-content:center;
-font-size:26px;text-decoration:none
-}
+/* WHATSAPP FLOAT */
+.whatsapp{position:fixed;right:20px;bottom:20px;width:56px;height:56px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none}
 
 /* RESPONSIVE */
 @media(max-width:900px){
@@ -242,9 +167,8 @@ h1{font-size:42px}
 <section id="political" class="divider">
 <h2>Political Clients</h2>
 <div class="political-grid">
-<img src="political-1.jpg"><img src="political-2.jpg">
-<img src="political-3.jpg"><img src="political-4.jpg">
-<img src="political-5.jpg"><img src="political-6.jpg">
+<img src="political-1.jpg"><img src="political-2.jpg"><img src="political-3.jpg">
+<img src="political-4.jpg"><img src="political-5.jpg"><img src="political-6.jpg">
 </div>
 </section>
 
@@ -263,7 +187,7 @@ h1{font-size:42px}
 <h2>Start a Project</h2>
 <form id="leadForm">
 <input placeholder="Full Name *" required>
-<input placeholder="Mobile Number (WhatsApp Preferred) *" required>
+<input id="clientPhone" placeholder="Mobile Number (WhatsApp Preferred) *" required>
 <input type="email" placeholder="Email Address *" required>
 
 <input placeholder="Business Name *" required>
@@ -306,10 +230,7 @@ h1{font-size:42px}
 </form>
 </section>
 
-<footer style="text-align:center;padding:40px;color:#777">
-© 2026 Kedarnath Advertising
-</footer>
-
+<footer style="text-align:center;padding:40px;color:#777">© 2026 Kedarnath Advertising</footer>
 <a href="https://wa.me/919921613113" class="whatsapp">💬</a>
 
 <script>
@@ -321,8 +242,7 @@ social:['social-1.jpg','social-2.jpg','design-1.jpg','design-2.jpg']
 function loadWork(type,btn){
 document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
 btn.classList.add('active');
-const box=document.getElementById('portfolioBox');
-box.innerHTML='';
+const box=document.getElementById('portfolioBox'); box.innerHTML='';
 DATA[type].forEach(f=>{
 if(f.endsWith('.mp4')){
 box.innerHTML+=`<div class="work"><div class="video-cover" onclick="this.outerHTML='<video src=${f} autoplay muted loop playsinline></video>'">▶</div></div>`;
@@ -333,26 +253,19 @@ box.innerHTML+=`<div class="work"><img src="${f}"></div>`;
 }
 loadWork('all');
 
-/* WHATSAPP SUBMIT */
 document.getElementById('leadForm').addEventListener('submit',function(e){
 e.preventDefault();
-const fields=this.querySelectorAll('input,select,textarea');
-let msg="*New Inquiry – Kedarnath Advertising*%0A%0A";
-fields.forEach(f=>{
-if(f.type==="checkbox" && f.checked){
-msg+=`• ${f.parentElement.innerText.trim()}%0A`;
-}else if(f.value && f.type!=="checkbox"){
-msg+=`${f.placeholder || "Field"}: ${f.value}%0A`;
-}
+const phone=document.getElementById('clientPhone').value.replace(/\D/g,'');
+if(phone.length<10){alert('Please enter a valid WhatsApp number');return;}
+let msg="*New Inquiry – KEDARNATH ADVERTISING*%0A%0A";
+this.querySelectorAll('input,select,textarea').forEach(f=>{
+if(f.type==="checkbox" && f.checked){msg+=`• ${f.parentElement.innerText.trim()}%0A`;}
+else if(f.value && f.type!=="checkbox"){msg+=`${f.placeholder||'Field'}: ${f.value}%0A`;}
 });
-window.open("https://wa.me/919921613113?text="+msg,"_blank");
+window.location.href=`https://wa.me/91${phone}?text=${msg}`;
 });
-
-function toggleMenu(){
-const m=document.getElementById('menu');
-m.style.right = m.style.right==="0px" ? "-100%" : "0px";
-}
+function toggleMenu(){const m=document.getElementById('menu');m.style.right=(m.style.right==="0px")?"-100%":"0px";}
 </script>
 
 </body>
-</html>
+                             </html>
